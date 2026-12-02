@@ -480,6 +480,8 @@ footer { background: var(--deep); color: rgba(250, 249, 246, 0.62); padding: 3re
 .footer-link { color: rgba(250, 249, 246, 0.7); text-decoration: none; font-size: 0.82rem; border-bottom: 1px solid rgba(250, 249, 246, 0.25); }
 .footer-link:hover { color: var(--paper); }
 .footer-right { font-size: 0.78rem; }
+.footer-privacy { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+.footer-privacy:hover { color: var(--paper); }
 
 /* ══════ RESPONSIVE ══════ */
 @media (max-width: 900px) {
@@ -1002,7 +1004,7 @@ footer { background: var(--deep); color: rgba(250, 249, 246, 0.62); padding: 3re
         <textarea id="f-message" name="message" placeholder="Tell me about your situation..." aria-label="Tell me about your situation"></textarea>
         <button type="submit" class="btn btn-primary">Start the conversation →</button>
       </form>
-      <div id="formCheck" class="form-check" data-sitekey="TURNSTILE_SITE_KEY"></div>
+      <div id="formCheck" class="form-check" data-sitekey="0x4AAAAAAGdTaLxWBfU1ywsx"></div>
       <div class="cta-or">or write to me directly</div>
       <p class="cta-direct"><span class="email-text">adam@tentmakerstrategies.com</span></p>
     </div>
@@ -1017,7 +1019,7 @@ footer { background: var(--deep); color: rgba(250, 249, 246, 0.62); padding: 3re
     <div class="footer-inner">
       <div class="footer-brand">Tentmaker Strategies</div>
       <a class="footer-link gap-entry" href="https://gap.tentmakerstrategies.com" data-gap="footer">Free AI Visibility Gap Analysis</a>
-      <div class="footer-right">© 2026 Tentmaker Strategies LLC · Texas</div>
+      <div class="footer-right">© 2026 Tentmaker Strategies LLC · Texas · <a class="footer-privacy" href="/privacy">Privacy</a></div>
     </div>
   </div>
 </footer>
