@@ -1,13 +1,100 @@
 <!DOCTYPE html>
-<html lang="en">
+<!-- AI Visibility Gap Analysis switch: the gap-off class on the next line hides the menu button, hero button, tool section and footer link. Delete it to turn all four on. -->
+<html lang="en" class="gap-off">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Adam Murphy | Tentmaker Strategies - Digital Strategy, Lead Generation & AI Systems</title>
-<meta name="description" content="Adam Murphy is a strategist and systems builder and the founder of Tentmaker Strategies. Lead generation, custom AI systems, and strategy for ministries, nonprofits, and purpose-driven businesses.">
+<meta name="description" content="Adam Murphy helps businesses, organizations, and ministries reach new audiences and capture leads, conversations, and partners, with a digital strategy you can measure.">
+<link rel="canonical" href="https://tentmakerstrategies.com/">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#FAF9F6">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tentmakerstrategies.com/">
+<meta property="og:site_name" content="Tentmaker Strategies">
+<meta property="og:title" content="Your mission deserves a strategy you can measure. | Tentmaker Strategies">
+<meta property="og:description" content="Targeted lead generation, AI visibility, websites designed to capture leads, and custom AI solutions, actively managed and measured. Adam Murphy, Strategist and Systems Builder.">
+<meta property="og:image" content="https://tentmakerstrategies.com/og-image.png?v=2">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Your mission deserves a strategy you can measure. | Tentmaker Strategies">
+<meta name="twitter:description" content="Targeted lead generation, AI visibility, websites designed to capture leads, and custom AI solutions, actively managed and measured. Adam Murphy, Strategist and Systems Builder.">
+<meta name="twitter:image" content="https://tentmakerstrategies.com/og-image.png?v=2">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://tentmakerstrategies.com/#org",
+      "name": "Tentmaker Strategies LLC",
+      "url": "https://tentmakerstrategies.com/",
+      "description": "Strategy and systems practice of Adam Murphy. Targeted lead generation, AI visibility and search optimization, websites designed to capture leads, custom AI solutions, and digital strategy with active management, for businesses, ministries, nonprofits, and mission-driven organizations.",
+      "founder": {
+        "@id": "https://tentmakerstrategies.com/#adam"
+      },
+      "email": "adam@tentmakerstrategies.com",
+      "areaServed": "United States",
+      "foundingDate": "2025-02",
+      "address": {
+        "@type": "PostalAddress",
+        "addressRegion": "TX",
+        "addressCountry": "US"
+      },
+      "knowsAbout": [
+        "Lead generation",
+        "Audience targeting",
+        "Meta advertising",
+        "Google Ads",
+        "Bing Ads",
+        "AI visibility",
+        "Answer engine optimization",
+        "Search optimization",
+        "Structured data",
+        "Website design for lead capture",
+        "Custom AI solutions",
+        "Digital strategy",
+        "Marketing measurement"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://tentmakerstrategies.com/#adam",
+      "name": "Adam Murphy",
+      "jobTitle": "Strategist and Systems Builder",
+      "image": "https://tentmakerstrategies.com/adam-murphy.jpg",
+      "worksFor": {
+        "@id": "https://tentmakerstrategies.com/#org"
+      },
+      "url": "https://tentmakerstrategies.com/",
+      "email": "adam@tentmakerstrategies.com",
+      "description": "Adam Murphy is a strategist and systems builder and the founder of Tentmaker Strategies LLC. He designs, builds, and actively manages lead generation campaigns, AI visibility, websites designed to capture leads, and custom AI solutions for businesses and mission-driven organizations.",
+      "sameAs": [
+        "https://www.youtube.com/watch?v=fGHaj32533U"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://tentmakerstrategies.com/#site",
+      "url": "https://tentmakerstrategies.com/",
+      "name": "Tentmaker Strategies",
+      "publisher": {
+        "@id": "https://tentmakerstrategies.com/#org"
+      }
+    }
+  ]
+}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300;1,9..40,400&display=swap" rel="stylesheet">
+<script>
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
 <style>
 :root {
   --ink: #0D0D0D;
@@ -16,11 +103,12 @@
   --accent: #1E4D7B;
   --accent-light: #7FB4F0;
   --accent-glow: rgba(30, 77, 123, 0.08);
-  --muted: #7A7568;
+  --muted: #686357;
   --border: #E8E3DB;
   --deep: #1A1612;
   --sage: #2F5D8A;
   --sage-light: #E7EEF5;
+  --good: #1F6B45;
 }
 
 * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -41,26 +129,26 @@ h1, h2, h3, .display { font-family: 'Instrument Serif', Georgia, serif; font-wei
 .display-md { font-size: clamp(1.6rem, 3vw, 2.4rem); letter-spacing: -0.01em; }
 .eyebrow { font-family: 'DM Sans', sans-serif; font-size: 0.72rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent); }
 .body-lg { font-size: 1.15rem; line-height: 1.8; color: var(--muted); }
-.body-sm { font-size: 0.92rem; line-height: 1.7; color: var(--muted); }
 
 .container { max-width: 1200px; margin: 0 auto; padding: 0 2rem; }
-.container-narrow { max-width: 800px; margin: 0 auto; padding: 0 2rem; }
 section { padding: 7rem 0; }
+section[id] { scroll-margin-top: 4rem; }
+.section-warm { background: var(--warm); }
 
 /* ══════ NAV ══════ */
 nav {
   position: fixed; top: 0; left: 0; right: 0; z-index: 100;
   padding: 1.2rem 2rem;
   display: flex; align-items: center; justify-content: space-between;
-  background: rgba(250, 249, 246, 0.92);
-  backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
   border-bottom: 1px solid transparent;
   transition: border-color 0.4s ease, padding 0.4s ease;
 }
+/* The frosted background sits on a layer behind the nav, so the phone menu can still cover the whole screen. */
+nav::before { content: ''; position: absolute; inset: 0; z-index: -1; background: rgba(250, 249, 246, 0.92); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); }
 nav.scrolled { border-bottom-color: var(--border); padding: 0.8rem 2rem; }
 .nav-brand { font-family: 'DM Sans', sans-serif; font-weight: 600; font-size: 0.85rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink); text-decoration: none; }
-.nav-links { display: flex; gap: 2.4rem; align-items: center; list-style: none; }
-.nav-links a { font-size: 0.82rem; font-weight: 500; color: var(--muted); text-decoration: none; letter-spacing: 0.02em; transition: color 0.3s ease; }
+.nav-links { display: flex; gap: 1.9rem; align-items: center; list-style: none; }
+.nav-links a { font-size: 0.82rem; font-weight: 500; color: var(--muted); text-decoration: none; letter-spacing: 0.02em; transition: color 0.3s ease; white-space: nowrap; }
 .nav-links a:hover { color: var(--ink); }
 .nav-cta { font-size: 0.82rem !important; font-weight: 600 !important; color: var(--paper) !important; background: var(--ink); padding: 0.6rem 1.4rem; border-radius: 6px; transition: background 0.3s ease, transform 0.2s ease !important; }
 .nav-cta:hover { background: var(--accent) !important; color: var(--paper) !important; transform: translateY(-1px); }
@@ -68,10 +156,7 @@ nav.scrolled { border-bottom-color: var(--border); padding: 0.8rem 2rem; }
 .nav-toggle span { display: block; width: 22px; height: 2px; background: var(--ink); margin: 5px 0; transition: all 0.3s ease; }
 
 /* ══════ HERO ══════ */
-.hero {
-  min-height: 100vh; display: flex; align-items: center;
-  position: relative; padding-top: 6rem; overflow: hidden;
-}
+.hero { position: relative; padding-top: 9.5rem; padding-bottom: 5rem; overflow: hidden; }
 .hero::before {
   content: ''; position: absolute; top: -20%; right: -10%;
   width: 60vw; height: 60vw;
@@ -80,6 +165,8 @@ nav.scrolled { border-bottom-color: var(--border); padding: 0.8rem 2rem; }
 }
 .hero::after { content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 1px; background: var(--border); }
 .hero-content { position: relative; z-index: 1; }
+.hero-grid { display: grid; grid-template-columns: 1.3fr 0.9fr; gap: 4rem; align-items: center; }
+.hero-grid > * { min-width: 0; }
 
 .hero-tag {
   display: inline-flex; align-items: center; gap: 0.6rem;
@@ -90,10 +177,9 @@ nav.scrolled { border-bottom-color: var(--border); padding: 0.8rem 2rem; }
 @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.4; } }
 .hero-tag span { font-size: 0.78rem; font-weight: 500; color: #4A6076; letter-spacing: 0.02em; }
 
-.hero h1 { margin-bottom: 1.8rem; max-width: 900px; }
+.hero h1 { margin-bottom: 1.8rem; font-size: clamp(2.5rem, 4.6vw, 4.1rem); }
 .hero h1 em { font-style: italic; color: var(--accent); }
-.hero-sub { max-width: 620px; margin-bottom: 3rem; }
-
+.hero-sub { max-width: 620px; margin-bottom: 2.4rem; }
 .hero-actions { display: flex; gap: 1rem; align-items: center; flex-wrap: wrap; }
 
 .btn {
@@ -107,37 +193,74 @@ nav.scrolled { border-bottom-color: var(--border); padding: 0.8rem 2rem; }
 .btn-outline { background: transparent; color: var(--ink); border: 1.5px solid var(--border); }
 .btn-outline:hover { border-color: var(--ink); transform: translateY(-2px); }
 
-/* Hero proof */
-.hero-proof {
-  margin-top: 5rem; padding-top: 3rem; border-top: 1px solid var(--border);
-  display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem;
-}
-.proof-item { text-align: center; }
-.proof-num { font-family: 'Instrument Serif', serif; font-size: 2.2rem; color: var(--ink); line-height: 1; margin-bottom: 0.3rem; }
-.proof-num .counter-suffix { font-size: 1.4rem; color: var(--muted); }
-.proof-label { font-size: 0.72rem; color: var(--muted); letter-spacing: 0.04em; }
-.proof-sublabel { font-size: 0.65rem; color: var(--accent); letter-spacing: 0.03em; margin-top: 0.15rem; font-weight: 500; }
+/* Sample results card */
+.instrument { background: #FFFFFF; border: 1px solid var(--border); border-radius: 16px; padding: 1.75rem; box-shadow: 0 24px 60px rgba(13, 13, 13, 0.07); }
+.instrument-top { display: flex; justify-content: space-between; align-items: center; gap: 1rem; margin-bottom: 1.4rem; }
+.instrument-title { font-size: 0.72rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
+.instrument-title.zone { margin: 0.2rem 0 0.7rem; }
+.status-pill { display: inline-flex; align-items: center; gap: 0.45rem; font-size: 0.74rem; font-weight: 600; color: var(--good); background: #E6F3EC; border: 1px solid #BFE0CD; border-radius: 100px; padding: 0.3rem 0.75rem; white-space: nowrap; }
+.status-pill::before { content: ''; width: 6px; height: 6px; border-radius: 50%; background: var(--good); }
+.kpis { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.75rem; margin-bottom: 1.4rem; }
+.kpi { border: 1px solid var(--border); border-radius: 10px; padding: 0.9rem 0.8rem; background: var(--paper); }
+.kpi-num { font-family: 'Instrument Serif', Georgia, serif; font-size: 1.7rem; line-height: 1; color: var(--ink); font-variant-numeric: tabular-nums; }
+.kpi-label { font-size: 0.68rem; color: var(--muted); margin-top: 0.35rem; line-height: 1.35; }
+.kpi-delta { font-size: 0.68rem; font-weight: 600; color: var(--good); margin-top: 0.2rem; }
+.spark { width: 100%; height: auto; display: block; }
+.spark-caption { display: flex; justify-content: space-between; font-size: 0.68rem; color: var(--muted); margin-top: 0.5rem; }
+.instrument-read { margin-top: 1.2rem; padding-top: 1.1rem; border-top: 1px solid var(--border); font-size: 0.84rem; line-height: 1.6; color: var(--ink); }
+.instrument-read strong { color: var(--accent); font-weight: 600; }
+.sample-tag { display: inline-block; margin-top: 0.9rem; font-size: 0.66rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
 
-/* ══════ PITCH ══════ */
+/* Two doors */
+.doors { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; margin-top: 4.5rem; padding-top: 3rem; border-top: 1px solid var(--border); }
+.door { display: flex; justify-content: space-between; align-items: center; gap: 1.5rem; padding: 1.75rem 2rem; border: 1.5px solid var(--border); border-radius: 14px; background: #FFFFFF; text-decoration: none; color: var(--ink); transition: border-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease; }
+.door:hover, .door:focus-visible { border-color: var(--accent); transform: translateY(-2px); box-shadow: 0 10px 30px rgba(30, 77, 123, 0.1); }
+.door-label { font-size: 0.7rem; font-weight: 600; letter-spacing: 0.13em; text-transform: uppercase; color: var(--accent); margin-bottom: 0.4rem; }
+.door-name { font-family: 'Instrument Serif', Georgia, serif; font-size: 1.75rem; line-height: 1.15; }
+.door-sub { font-size: 0.88rem; color: var(--muted); margin-top: 0.35rem; }
+.door-arrow { flex-shrink: 0; width: 44px; height: 44px; border-radius: 50%; border: 1.5px solid var(--border); display: flex; align-items: center; justify-content: center; color: var(--accent); font-size: 1.1rem; }
+
+/* ══════ PROBLEM ══════ */
 .pitch { background: var(--deep); color: var(--paper); position: relative; overflow: hidden; }
 .pitch::before { content: ''; position: absolute; top: 0; left: 50%; transform: translateX(-50%); width: 600px; height: 600px; background: radial-gradient(circle, rgba(30, 77, 123, 0.06) 0%, transparent 70%); pointer-events: none; }
 .pitch .eyebrow { color: var(--accent-light); margin-bottom: 1.5rem; }
 .pitch h2 { margin-bottom: 2rem; max-width: 750px; }
 .pitch .body-lg { color: rgba(250, 249, 246, 0.7); max-width: 640px; margin-bottom: 1.5rem; }
+.pitch .lead-claim { font-family: 'Instrument Serif', Georgia, serif; font-size: clamp(1.3rem, 2.1vw, 1.65rem); line-height: 1.45; color: var(--paper); max-width: 780px; margin-top: 2.4rem; margin-bottom: 0; padding-left: 1.4rem; border-left: 2px solid var(--accent-light); }
 
 .pitch-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin-top: 4rem; }
+.pitch-grid-label { grid-column: 1 / -1; margin-bottom: -0.5rem; }
+.pitch .pitch-grid-label .eyebrow { color: rgba(250, 249, 246, 0.45); font-size: 0.68rem; }
 .pitch-card { padding: 2rem; border: 1px solid rgba(255,255,255,0.08); border-radius: 12px; background: rgba(255,255,255,0.03); transition: all 0.4s ease; }
 .pitch-card:hover { border-color: rgba(30, 77, 123, 0.3); background: rgba(30, 77, 123, 0.05); transform: translateY(-4px); }
-.pitch-card-icon { width: 44px; height: 44px; border-radius: 10px; background: rgba(30, 77, 123, 0.12); display: flex; align-items: center; justify-content: center; margin-bottom: 1.2rem; font-size: 1.2rem; }
+.pitch-card-mark { font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-size: 1.05rem; color: var(--accent-light); margin-bottom: 0.9rem; }
 .pitch-card h3 { font-size: 1.2rem; margin-bottom: 0.6rem; color: var(--paper); }
 .pitch-card p { font-size: 0.88rem; line-height: 1.7; color: rgba(250, 249, 246, 0.55); }
+
+/* ══════ GAP ANALYSIS ══════ */
+.gap-band { background: var(--warm); }
+.gap-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: center; }
+.gap-grid > * { min-width: 0; }
+.gap-grid h2 { margin-top: 1rem; margin-bottom: 1.2rem; }
+.gap-grid .body-lg { margin-bottom: 2rem; }
+.gap-card { background: #FFFFFF; border: 1px solid var(--border); border-radius: 16px; padding: 1.75rem; }
+.gap-score { display: flex; align-items: baseline; gap: 0.5rem; margin-bottom: 1.2rem; }
+.gap-score-num { font-family: 'Instrument Serif', Georgia, serif; font-size: 3.2rem; line-height: 1; color: var(--accent); }
+.gap-score-of { font-size: 0.85rem; color: var(--muted); }
+.gap-row { display: grid; grid-template-columns: 9.5rem 1fr 2.6rem; gap: 0.75rem; align-items: center; padding: 0.42rem 0; font-size: 0.8rem; }
+.gap-row span:first-child { color: var(--ink); }
+.gap-bar { height: 6px; border-radius: 6px; background: var(--sage-light); overflow: hidden; }
+.gap-bar i { display: block; height: 100%; border-radius: 6px; background: var(--accent); }
+.gap-row span:last-child { text-align: right; color: var(--muted); font-variant-numeric: tabular-nums; }
+
+/* AI Visibility Gap Analysis switch: html.gap-off hides all four entry points. */
+.gap-off .gap-entry { display: none !important; }
 
 /* ══════ SERVICES ══════ */
 .services-header { text-align: center; max-width: 700px; margin: 0 auto 5rem; }
 .services-header h2 { margin-top: 1rem; margin-bottom: 1.2rem; }
 
 .service-block { display: grid; grid-template-columns: 1fr 1.2fr; gap: 4rem; align-items: start; padding: 4rem 0; border-top: 1px solid var(--border); }
-.service-block:last-child { padding-bottom: 0; }
 .service-num { font-family: 'Instrument Serif', serif; font-size: 4rem; color: var(--border); line-height: 1; margin-bottom: 1rem; }
 .service-name { font-family: 'Instrument Serif', serif; font-size: 1.8rem; margin-bottom: 1rem; line-height: 1.2; }
 .service-desc { color: var(--muted); font-size: 0.95rem; line-height: 1.8; margin-bottom: 1.5rem; }
@@ -149,30 +272,30 @@ nav.scrolled { border-bottom-color: var(--border); padding: 0.8rem 2rem; }
 .service-result { display: flex; gap: 1rem; align-items: flex-start; padding: 1rem 0; border-bottom: 1px solid var(--border); }
 .service-result:last-child { border-bottom: none; padding-bottom: 0; }
 .service-result-icon { flex-shrink: 0; width: 28px; height: 28px; border-radius: 50%; background: #FFFFFF; border: 1px solid var(--border); display: flex; align-items: center; justify-content: center; margin-top: 2px; }
-.service-result-icon svg { width: 14px; height: 14px; stroke: var(--accent); }
+.service-result-icon::before { content: '\2713'; color: var(--accent); font-size: 0.78rem; font-weight: 700; line-height: 1; }
 .service-result-text { font-size: 0.9rem; color: var(--ink); line-height: 1.6; }
 .service-result-text strong { font-weight: 600; }
 
-
-/* ══════ STRATEGY LAYER BAND ══════ */
+/* Dark summary bands (services and "What every strategy needs") */
 .strategy-band { margin-top: 4.5rem; background: var(--deep); color: var(--paper); border-radius: 16px; padding: 2.75rem 3rem; display: grid; grid-template-columns: auto 1fr; gap: 2.5rem; align-items: center; position: relative; overflow: hidden; }
 .strategy-band::before { content: ''; position: absolute; top: -40%; right: -10%; width: 40vw; height: 40vw; background: radial-gradient(circle, rgba(30,77,123,0.18) 0%, transparent 65%); pointer-events: none; }
 .strategy-band .sb-label { font-family: 'Instrument Serif', serif; font-size: 1.9rem; line-height: 1.1; color: var(--accent-light); position: relative; z-index: 1; }
 .strategy-band p { color: rgba(250, 249, 246, 0.72); font-size: 0.98rem; line-height: 1.75; position: relative; z-index: 1; margin: 0; }
 @media (max-width: 700px) { .strategy-band { grid-template-columns: 1fr; gap: 1.2rem; padding: 2rem 1.5rem; } .strategy-band .sb-label { font-size: 1.6rem; } }
+.start-small .sb-label { font-size: clamp(1.7rem, 2.9vw, 2.35rem); line-height: 1.2; }
+@media (min-width: 901px) {
+  .start-small { grid-template-columns: auto 1fr; gap: 3.5rem; padding: 3.25rem 3.25rem; }
+  .start-small .sb-label { white-space: nowrap; }
+}
 
 /* ══════ LEAD GEN FEATURE ══════ */
 .leadgen-feature { background: var(--warm); position: relative; overflow: hidden; }
 .leadgen-feature::before { content: ''; position: absolute; top: -10%; right: -5%; width: 40vw; height: 40vw; background: radial-gradient(circle, rgba(47,93,138,0.06) 0%, transparent 60%); pointer-events: none; }
-
 .leadgen-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: center; }
-.leadgen-left h2 { margin-top: 1rem; margin-bottom: 1.5rem; }
+.leadgen-left h2 { margin-top: 1rem; margin-bottom: 1.5rem; text-wrap: balance; }
 .leadgen-left .body-lg { margin-bottom: 2rem; }
-
-.leadgen-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
-.leadgen-stat { text-align: center; padding: 1.5rem 1rem; background: var(--paper); border-radius: 12px; border: 1px solid var(--border); }
-.leadgen-stat-num { font-family: 'Instrument Serif', serif; font-size: 1.8rem; color: var(--accent); line-height: 1; margin-bottom: 0.3rem; }
-.leadgen-stat-label { font-size: 0.7rem; color: var(--muted); letter-spacing: 0.03em; }
+.platform-tags { margin-top: 0.4rem; }
+.platform-tags .service-tag { background: var(--paper); }
 
 .leadgen-flow { position: relative; z-index: 1; }
 .flow-step { display: flex; gap: 1.2rem; align-items: flex-start; margin-bottom: 1.5rem; }
@@ -181,93 +304,58 @@ nav.scrolled { border-bottom-color: var(--border); padding: 0.8rem 2rem; }
 .flow-content h4 { font-family: 'DM Sans', sans-serif; font-weight: 600; font-size: 0.9rem; color: var(--ink); margin-bottom: 0.2rem; }
 .flow-content p { font-size: 0.85rem; color: var(--muted); line-height: 1.6; }
 
-/* ══════ COST COMPARISON ══════ */
-.the-case { background: var(--paper); }
-.case-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: center; }
-.case-left h2 { margin-top: 1rem; margin-bottom: 1.5rem; }
-.case-left .body-lg { margin-bottom: 1.5rem; }
-
-.compare-table { width: 100%; border-collapse: separate; border-spacing: 0; border-radius: 12px; overflow: hidden; border: 1px solid var(--border); background: var(--paper); }
-.compare-table th { font-family: 'DM Sans', sans-serif; font-size: 0.72rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; padding: 1rem 1.5rem; text-align: left; background: var(--paper); border-bottom: 1px solid var(--border); }
-.compare-table th:last-child { color: var(--accent); }
-.compare-table td { font-size: 0.88rem; padding: 0.9rem 1.5rem; border-bottom: 1px solid var(--border); }
-.compare-table tr:last-child td { border-bottom: none; }
-.compare-table td:first-child { color: var(--muted); font-weight: 500; }
-.compare-table td:nth-child(2) { color: var(--muted); opacity: 0.6; }
-.compare-table td:last-child { color: var(--sage); font-weight: 600; }
-.compare-table .total-row td { font-weight: 700; border-top: 2px solid var(--border); font-size: 1rem; }
-.compare-table .total-row td:nth-child(2) { color: #c0392b; opacity: 1; }
-.compare-table .total-row td:last-child { color: var(--accent); }
-
-/* ══════ APPROACH ══════ */
-.approach-header { text-align: center; max-width: 700px; margin: 0 auto 5rem; }
-.approach-header h2 { margin-top: 1rem; margin-bottom: 1rem; }
-.approach-timeline { position: relative; max-width: 700px; margin: 0 auto; }
-.approach-timeline::before { content: ''; position: absolute; top: 0; left: 28px; bottom: 0; width: 1px; background: var(--border); }
-.approach-step { display: flex; gap: 2.5rem; margin-bottom: 3rem; position: relative; }
-.approach-step:last-child { margin-bottom: 0; }
-.approach-dot { flex-shrink: 0; width: 56px; height: 56px; border-radius: 50%; background: var(--paper); border: 2px solid var(--border); display: flex; align-items: center; justify-content: center; font-family: 'Instrument Serif', serif; font-size: 1.2rem; color: var(--accent); position: relative; z-index: 1; transition: all 0.3s ease; }
-.approach-step:hover .approach-dot { border-color: var(--accent); background: var(--accent-glow); }
-.approach-step-content h3 { font-size: 1.3rem; margin-bottom: 0.5rem; }
-.approach-step-content p { font-size: 0.9rem; color: var(--muted); line-height: 1.7; }
-
-/* ══════ AI SECTION ══════ */
+/* ══════ APPLIED AI ══════ */
 .ai-section { background: var(--deep); color: var(--paper); position: relative; overflow: hidden; }
 .ai-section::after { content: ''; position: absolute; bottom: -30%; right: -10%; width: 50vw; height: 50vw; background: radial-gradient(circle, rgba(47, 93, 138, 0.08) 0%, transparent 60%); pointer-events: none; }
-
 .ai-header { max-width: 700px; margin-bottom: 4rem; }
 .ai-header .eyebrow { color: var(--accent-light); margin-bottom: 1rem; }
 .ai-header h2 { margin-bottom: 1.5rem; }
 .ai-header .body-lg { color: rgba(250, 249, 246, 0.65); }
-
-.ai-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
+.ai-grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
 .ai-card { padding: 2.5rem; border-radius: 16px; border: 1px solid rgba(255,255,255,0.06); background: rgba(255,255,255,0.02); transition: all 0.4s ease; }
 .ai-card:hover { border-color: rgba(47, 93, 138, 0.3); background: rgba(47, 93, 138, 0.04); }
 .ai-card .eyebrow { color: var(--accent-light); margin-bottom: 0.8rem; font-size: 0.68rem; }
 .ai-card h3 { font-size: 1.4rem; margin-bottom: 0.8rem; }
 .ai-card p { font-size: 0.88rem; color: rgba(250, 249, 246, 0.5); line-height: 1.7; }
 
-.ai-card-featured {
-  grid-column: 1 / -1;
-  background: linear-gradient(135deg, rgba(47,93,138,0.08) 0%, rgba(30,77,123,0.05) 100%);
-  border-color: rgba(47,93,138,0.15);
-  display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center;
-}
-.ai-card-featured h3 { font-size: 1.8rem; }
-.ai-card-featured p { font-size: 0.95rem; color: rgba(250, 249, 246, 0.6); }
+/* ══════ WHO IT'S FOR ══════ */
+.audience-header { max-width: 700px; margin: 0 auto 1rem; text-align: center; }
+.audience-header h2 { margin-top: 1rem; }
+.aud-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-top: 3.5rem; }
+.aud-card { background: #FFFFFF; border: 1px solid var(--border); border-radius: 16px; padding: 2.5rem; min-width: 0; scroll-margin-top: 6rem; }
+.service-label { font-size: 0.72rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent); margin-bottom: 1rem; }
+.aud-card h3 { font-size: 1.75rem; margin: 0 0 1rem; }
+.aud-card > p { color: var(--muted); font-size: 0.95rem; line-height: 1.8; margin-bottom: 1.4rem; }
+.aud-list { list-style: none; display: grid; gap: 0.7rem; font-size: 0.9rem; line-height: 1.6; }
+.aud-list li { position: relative; padding-left: 1.5rem; }
+.aud-list li::before { content: '\2713'; position: absolute; left: 0; top: 0; color: var(--accent); font-weight: 700; font-size: 0.8rem; }
+.proof-line { margin-top: 1.6rem; padding-left: 1rem; border-left: 2px solid var(--accent); font-size: 0.92rem; line-height: 1.65; color: var(--ink); }
 
-.ai-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
-.ai-stat { text-align: center; padding: 1.5rem; border-radius: 12px; background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.06); }
-.ai-stat-num { font-family: 'Instrument Serif', serif; font-size: 2rem; color: var(--accent-light); line-height: 1; margin-bottom: 0.3rem; }
-.ai-stat-label { font-size: 0.72rem; color: rgba(250,249,246,0.4); letter-spacing: 0.04em; }
-
-.ai-powered-badge {
-  margin-top: 2rem; display: inline-flex; align-items: center; gap: 0.5rem;
-  padding: 0.5rem 1.2rem; border-radius: 100px;
-  border: 1px solid rgba(47,93,138,0.2); background: rgba(47,93,138,0.06);
-  font-size: 0.75rem; color: rgba(250,249,246,0.5); letter-spacing: 0.04em;
-}
-.ai-powered-badge strong { color: var(--accent-light); font-weight: 600; }
+/* ══════ WHAT EVERY STRATEGY NEEDS ══════ */
+.approach-header { text-align: center; max-width: 700px; margin: 0 auto 3.5rem; }
+.approach-header h2 { margin-top: 1rem; margin-bottom: 1rem; }
+.approach-header .eyebrow { font-size: 1rem; letter-spacing: 0.16em; }
+.approach-timeline { position: relative; max-width: 880px; margin: 0 auto; }
+.approach-timeline::before { content: ''; position: absolute; top: 0; left: 34px; bottom: 0; width: 1px; background: var(--border); }
+.approach-step { display: flex; gap: 2.5rem; margin-bottom: 3.5rem; position: relative; }
+.approach-step:last-child { margin-bottom: 0; }
+.approach-dot { flex-shrink: 0; width: 68px; height: 68px; border-radius: 50%; background: var(--paper); border: 2px solid var(--border); display: flex; align-items: center; justify-content: center; font-family: 'Instrument Serif', serif; font-size: 1.5rem; color: var(--accent); position: relative; z-index: 1; transition: all 0.3s ease; }
+.approach-step:hover .approach-dot { border-color: var(--accent); background: var(--accent-glow); }
+.step-verb { font-size: 0.84rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent); margin-bottom: 0.35rem; }
+.approach-step-content h3 { font-size: clamp(1.75rem, 2.9vw, 2.4rem); margin-bottom: 0.7rem; }
+.approach-step-content p { font-size: 1.06rem; color: var(--muted); line-height: 1.75; }
+.approach-step-content p strong { color: var(--ink); font-weight: 600; }
 
 /* ══════ ABOUT ══════ */
 .about-grid { display: grid; grid-template-columns: 1fr 1.3fr; gap: 5rem; align-items: center; }
 .about-photo { aspect-ratio: 4/5; background: var(--warm); border-radius: 16px; border: 1px solid var(--border); display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden; }
-.about-photo-inner { text-align: center; padding: 3rem; }
 .about-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
-.about-photo-monogram { font-family: 'Instrument Serif', serif; font-size: 5rem; color: var(--accent); opacity: 0.15; line-height: 1; margin-bottom: 1rem; }
-.about-photo-label { font-size: 0.78rem; color: var(--muted); letter-spacing: 0.1em; text-transform: uppercase; }
-.about-right h2 { margin-top: 1rem; margin-bottom: 1.5rem; }
+.about-right h2 { margin-top: 1rem; margin-bottom: 1.5rem; font-size: clamp(1.4rem, 2.5vw, 2.1rem); }
 .about-right .body-lg { margin-bottom: 1.5rem; }
 .about-credentials { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 2rem; }
 .credential-tag { font-size: 0.75rem; font-weight: 500; padding: 0.4rem 1rem; background: #EEF3F8; border: 1px solid #C8D9E8; border-radius: 100px; color: #4A6076; }
 
-/* ══════ CLIENTS ══════ */
-.clients-served { background: var(--warm); padding: 4rem 0; }
-.clients-inner { display: flex; align-items: center; justify-content: center; gap: 3rem; flex-wrap: wrap; }
-.clients-label { font-size: 0.72rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); opacity: 0.5; }
-.client-name { font-family: 'Instrument Serif', serif; font-size: 1.05rem; color: var(--ink); opacity: 0.55; }
-
-/* ══════ CTA ══════ */
+/* ══════ CONTACT ══════ */
 .cta-section { text-align: center; }
 .cta-inner { max-width: 700px; margin: 0 auto; }
 .cta-inner h2 { margin-top: 1rem; margin-bottom: 1.2rem; }
@@ -286,100 +374,47 @@ nav.scrolled { border-bottom-color: var(--border); padding: 0.8rem 2rem; }
 .cta-or { margin: 2.5rem 0; display: flex; align-items: center; gap: 1.5rem; color: var(--muted); font-size: 0.82rem; }
 .cta-or::before, .cta-or::after { content: ''; flex: 1; height: 1px; background: var(--border); }
 .cta-direct { font-size: 0.92rem; color: var(--muted); }
-.cta-direct a { color: var(--accent); text-decoration: none; font-weight: 600; transition: color 0.3s ease; }
-.cta-direct a:hover { color: var(--ink); }
+.cta-direct .email-text { color: var(--accent); font-weight: 600; user-select: all; }
 
 /* ══════ FOOTER ══════ */
 footer { background: var(--deep); color: rgba(250, 249, 246, 0.4); padding: 3rem 0; }
 .footer-inner { display: flex; justify-content: space-between; align-items: center; }
 .footer-brand { font-family: 'DM Sans', sans-serif; font-weight: 600; font-size: 0.82rem; letter-spacing: 0.08em; text-transform: uppercase; color: rgba(250, 249, 246, 0.5); }
+.footer-link { color: rgba(250, 249, 246, 0.7); text-decoration: none; font-size: 0.82rem; border-bottom: 1px solid rgba(250, 249, 246, 0.25); }
+.footer-link:hover { color: var(--paper); }
 .footer-right { font-size: 0.78rem; }
-
-/* ══════ ANIMATIONS ══════ */
-.reveal { opacity: 0; transform: translateY(30px); transition: opacity 0.8s ease, transform 0.8s ease; }
-.reveal.visible { opacity: 1; transform: translateY(0); }
-.reveal-delay-1 { transition-delay: 0.1s; }
-.reveal-delay-2 { transition-delay: 0.2s; }
-.reveal-delay-3 { transition-delay: 0.3s; }
 
 /* ══════ RESPONSIVE ══════ */
 @media (max-width: 900px) {
-  .hero-proof { grid-template-columns: repeat(2, 1fr); }
+  .hero { padding-top: 7.5rem; }
+  .hero-grid { grid-template-columns: 1fr; gap: 3rem; }
+  .doors { grid-template-columns: 1fr; margin-top: 3rem; }
   .pitch-grid { grid-template-columns: 1fr; }
+  .gap-grid { grid-template-columns: 1fr; gap: 3rem; }
   .service-block { grid-template-columns: 1fr; gap: 2rem; }
   .leadgen-grid { grid-template-columns: 1fr; gap: 3rem; }
-  .case-grid { grid-template-columns: 1fr; gap: 3rem; }
-  .ai-grid { grid-template-columns: 1fr; }
-  .ai-card-featured { grid-template-columns: 1fr; }
+  .ai-grid-3, .aud-grid { grid-template-columns: 1fr; }
+  .aud-card { padding: 1.8rem; }
   .about-grid { grid-template-columns: 1fr; gap: 3rem; }
   .about-photo { aspect-ratio: 16/9; }
-  .leadgen-stats { grid-template-columns: repeat(3, 1fr); }
 }
 @media (max-width: 700px) {
   section { padding: 5rem 0; }
-  .container, .container-narrow { padding: 0 1.2rem; }
-  .hero-proof { grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
+  .container { padding: 0 1.2rem; }
   .nav-links { display: none; position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: var(--paper); flex-direction: column; justify-content: center; align-items: center; gap: 2rem; z-index: 99; }
   .nav-links.open { display: flex; }
   .nav-links a { font-size: 1.2rem; }
   .nav-toggle { display: block; }
-  .compare-table { font-size: 0.82rem; }
-  .compare-table th, .compare-table td { padding: 0.7rem 0.8rem; }
   .footer-inner { flex-direction: column; gap: 1rem; text-align: center; }
-  .clients-inner { gap: 1.5rem; }
-  .leadgen-stats { grid-template-columns: 1fr 1fr; }
+  .door { padding: 1.4rem 1.3rem; }
+  .door-name { font-size: 1.5rem; }
+  .gap-row { grid-template-columns: 7.5rem 1fr 2.4rem; }
+  .kpi-num { font-size: 1.45rem; }
+  .approach-timeline::before { left: 26px; }
+  .approach-dot { width: 52px; height: 52px; font-size: 1.2rem; }
+  .approach-step { gap: 1.2rem; margin-bottom: 2.6rem; }
 }
 </style>
-<link rel="canonical" href="https://tentmakerstrategies.com/">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://tentmakerstrategies.com/">
-<meta property="og:site_name" content="Tentmaker Strategies">
-<meta property="og:title" content="Adam Murphy | Tentmaker Strategies">
-<meta property="og:description" content="Lead generation, custom AI systems, and strategy for ministries, nonprofits, and purpose-driven businesses.">
-<meta property="og:image" content="https://tentmakerstrategies.com/og-image.png">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Adam Murphy | Tentmaker Strategies">
-<meta name="twitter:description" content="Lead generation, custom AI systems, and strategy for ministries, nonprofits, and purpose-driven businesses.">
-<meta name="twitter:image" content="https://tentmakerstrategies.com/og-image.png">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "ProfessionalService",
-      "@id": "https://tentmakerstrategies.com/#org",
-      "name": "Tentmaker Strategies LLC",
-      "url": "https://tentmakerstrategies.com/",
-      "description": "Digital strategy consultancy providing lead generation systems, measurement infrastructure, AI implementation, and campaign strategy for ministries, nonprofits, and purpose-driven businesses.",
-      "founder": { "@id": "https://tentmakerstrategies.com/#adam" },
-      "email": "adam@tentmakerstrategies.com",
-      "areaServed": "United States",
-      "foundingDate": "2025-02",
-      "address": { "@type": "PostalAddress", "addressRegion": "TX", "addressCountry": "US" },
-      "knowsAbout": ["Lead generation", "Meta advertising", "Google Ads", "AI implementation", "AI search optimization", "Marketing measurement", "Ministry campaign strategy", "Organizational strategy"]
-    },
-    {
-      "@type": "Person",
-      "@id": "https://tentmakerstrategies.com/#adam",
-      "name": "Adam Murphy",
-      "jobTitle": "Strategist and Systems Builder",
-      "image": "https://tentmakerstrategies.com/adam-murphy.jpg",
-      "worksFor": { "@id": "https://tentmakerstrategies.com/#org" },
-      "url": "https://tentmakerstrategies.com/",
-      "email": "adam@tentmakerstrategies.com",
-      "description": "Adam Murphy is a business and AI systems consultant and the founder of Tentmaker Strategies LLC. He builds lead generation systems, measurement infrastructure, and AI operations for small businesses, ministries, and mission-driven organizations.",
-      "sameAs": ["https://www.youtube.com/watch?v=fGHaj32533U"]
-    },
-    {
-      "@type": "WebSite",
-      "@id": "https://tentmakerstrategies.com/#site",
-      "url": "https://tentmakerstrategies.com/",
-      "name": "Tentmaker Strategies",
-      "publisher": { "@id": "https://tentmakerstrategies.com/#org" }
-    }
-  ]
-}
-</script>
 </head>
 <body>
 
@@ -389,10 +424,10 @@ footer { background: var(--deep); color: rgba(250, 249, 246, 0.4); padding: 3rem
   <ul class="nav-links" id="navLinks">
     <li><a href="#services">Services</a></li>
     <li><a href="#leadgen">Lead Generation</a></li>
-    <li><a href="#approach">Approach</a></li>
     <li><a href="#ai">AI Solutions</a></li>
     <li><a href="#about">About</a></li>
-    <li><a href="#contact" class="nav-cta">Start a Conversation</a></li>
+    <li><a href="#contact">Start a conversation</a></li>
+    <li class="gap-entry"><a href="https://gap.tentmakerstrategies.com" class="nav-cta" data-gap="menu">Free AI Visibility Gap Analysis</a></li>
   </ul>
   <button class="nav-toggle" id="navToggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
 </nav>
@@ -400,77 +435,128 @@ footer { background: var(--deep); color: rgba(250, 249, 246, 0.4); padding: 3rem
 <!-- ══════ HERO ══════ -->
 <section class="hero" id="hero">
   <div class="container hero-content">
-    <div class="hero-tag">
-      <div class="hero-tag-dot"></div>
-      <span>Now booking &middot; Fall 2026</span>
+    <div class="hero-grid">
+      <div>
+        <div class="hero-tag">
+          <div class="hero-tag-dot"></div>
+          <span>Digital strategy, lead generation and AI systems</span>
+        </div>
+        <h1 class="display-xl">Your mission deserves<br>a <em>strategy</em><br>you can measure.</h1>
+        <p class="body-lg hero-sub">
+          I help businesses, organizations, and ministries reach new audiences and capture leads, conversations, and partners.
+        </p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary">Start a conversation →</a>
+          <a href="https://gap.tentmakerstrategies.com" class="btn btn-outline gap-entry" data-gap="hero">Run a free AI Visibility Gap Analysis</a>
+        </div>
+      </div>
+
+      <div class="instrument" aria-label="Sample client dashboard with invented numbers">
+        <div class="instrument-top">
+          <div class="instrument-title">Where you are</div>
+          <div class="status-pill">On course</div>
+        </div>
+        <div class="kpis">
+          <div class="kpi"><div class="kpi-num">42</div><div class="kpi-label">New inquiries this month</div><div class="kpi-delta">up 18%</div></div>
+          <div class="kpi"><div class="kpi-num">$31</div><div class="kpi-label">Cost per inquiry</div><div class="kpi-delta">down $6</div></div>
+          <div class="kpi"><div class="kpi-num">9</div><div class="kpi-label">Booked conversations</div><div class="kpi-delta">up 3</div></div>
+        </div>
+        <div class="instrument-title zone">Where you're going</div>
+        <svg class="spark" viewBox="0 0 320 96" role="img" aria-label="Inquiries per week rising toward a dashed target line over twelve weeks">
+          <line x1="0" y1="8" x2="320" y2="8" stroke="#1F6B45" stroke-width="1.5" stroke-dasharray="5 5"/>
+          <text x="0" y="22" font-family="DM Sans, sans-serif" font-size="9.5" font-weight="600" fill="#1F6B45">Target: 60 a month</text>
+          <path d="M0 96 L0 88 L29 85 L58 86 L87 78 L116 79 L145 70 L174 71 L203 61 L232 57 L261 49 L290 44 L320 34 L320 96 Z" fill="#E7EEF5"/>
+          <path d="M0 88 L29 85 L58 86 L87 78 L116 79 L145 70 L174 71 L203 61 L232 57 L261 49 L290 44 L320 34" fill="none" stroke="#1E4D7B" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+          <circle cx="320" cy="34" r="4" fill="#1E4D7B"/>
+        </svg>
+        <div class="spark-caption"><span>12 weeks ago</span><span>Inquiries per month</span><span>Now: 42</span></div>
+        <div class="instrument-read"><strong>Is it working?</strong> Yes. Search ads are carrying the growth. The Facebook test is not earning its keep, so we pause it and move that budget.</div>
+        <span class="sample-tag">Sample · invented numbers</span>
+      </div>
     </div>
-    <h1 class="display-xl">
-      Your mission deserves<br>
-      a <em>full team's</em> impact.<br>
-      Not a full team's budget.
-    </h1>
-    <p class="body-lg hero-sub">
-      Strategic digital consulting for ministries, nonprofits, and purpose-driven businesses. Targeted campaigns. Intelligent lead systems. AI-powered operations. Every dollar stewarded toward maximum impact.
+
+    <div class="doors">
+      <a class="door" href="#businesses">
+        <div>
+          <div class="door-label">For owners, founders, and operators</div>
+          <div class="door-name">Businesses</div>
+          <div class="door-sub">Builders, home services, professional firms, and small businesses.</div>
+        </div>
+        <div class="door-arrow">→</div>
+      </a>
+      <a class="door" href="#organizations">
+        <div>
+          <div class="door-label">For ministry and nonprofit leaders</div>
+          <div class="door-name">Organizations</div>
+          <div class="door-sub">Mission-driven teams that measure success in people reached and served.</div>
+        </div>
+        <div class="door-arrow">→</div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ══════ PROBLEM ══════ -->
+<section class="pitch" id="problem">
+  <div class="container">
+    <div class="eyebrow">The Problem</div>
+    <h2 class="display-lg">
+      Most digital spending is a guess.<br>
+      You deserve to know what's working.
+    </h2>
+    <p class="body-lg">
+      Owners and founders are told they need a new website, ads, social media, AI. Most of it is sold with no agreed measure of success and no one watching the results. Without clear KPIs, honest measurement, and active management, the odds of it paying off are low.
     </p>
-    <div class="hero-actions">
-      <a href="#contact" class="btn btn-primary">Book a Free Strategy Call →</a>
-      <a href="#services" class="btn btn-outline">See What's Possible</a>
-    </div>
-    <div class="hero-proof">
-      <div class="proof-item">
-        <div class="proof-num"><span id="leadCounter">4,148</span><span class="counter-suffix">+</span></div>
-        <div class="proof-label">Leads Generated</div>
-        <div class="proof-sublabel">across client campaigns, 2026</div>
+    <p class="body-lg">
+      Together we establish the metrics that define success for you, build the strategy and systems around them, and manage them actively. At every step you have visibility on the results, what they mean, and what we do next. You can only expect what you inspect.
+    </p>
+    <p class="lead-claim">
+      Every tool is only as good as the strategy that directs it, the system around it, and the person actively managing it.
+    </p>
+    <div class="pitch-grid">
+      <div class="pitch-grid-label"><span class="eyebrow">Sound familiar?</span></div>
+      <div class="pitch-card">
+        <div class="pitch-card-mark">"We paid for a website."</div>
+        <h3>It isn't bringing in leads yet</h3>
+        <p>It looks good, but you can't see where visitors come from, what they do there, or why they leave without reaching out.</p>
       </div>
-      <div class="proof-item">
-        <div class="proof-num">8</div>
-        <div class="proof-label">Countries Reached</div>
-        <div class="proof-sublabel">across client campaigns</div>
+      <div class="pitch-card">
+        <div class="pitch-card-mark">"We're spending on ads."</div>
+        <h3>Results grow with active management</h3>
+        <p>Strong ads start with sound targeting, messaging, creative, and the right budget for the audience. Performance then grows as someone measures, adapts, and redeploys: more of what works, less of what doesn't.</p>
       </div>
-      <div class="proof-item">
-        <div class="proof-num">$700K<span class="counter-suffix">+</span></div>
-        <div class="proof-label">Client Run Rate</div>
-        <div class="proof-sublabel">home services, turnaround story</div>
-      </div>
-      <div class="proof-item">
-        <div class="proof-num">$2.79</div>
-        <div class="proof-label">Lowest Cost Per Lead</div>
-        <div class="proof-sublabel">international outreach campaign, 2026</div>
+      <div class="pitch-card">
+        <div class="pitch-card-mark">"Everyone says we need AI."</div>
+        <h3>Where would it actually help?</h3>
+        <p>AI earns its place where it removes friction from your systems and processes and increases productivity. A clear look at how your team works shows where that is.</p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ══════ PITCH ══════ -->
-<section class="pitch" id="problem">
+<!-- ══════ GAP ANALYSIS ══════ -->
+<section class="gap-band gap-entry" id="gap">
   <div class="container">
-    <div class="eyebrow reveal">The Problem</div>
-    <h2 class="display-lg reveal reveal-delay-1">
-      You've got the vision.<br>
-      What's missing is the machine.
-    </h2>
-    <p class="body-lg reveal reveal-delay-2">
-      Whether you're launching a ministry, scaling a nonprofit, or building a business that exists to serve — you need the capabilities of a marketing manager, a web developer, a data analyst, an ad specialist, and an IT consultant. Hiring for all five would cost $300K+ per year. You don't have that budget. But you still need those results.
-    </p>
-    <p class="body-lg reveal reveal-delay-3">
-      Every dollar you've been entrusted with carries weight. Faithful stewardship means getting maximum impact from every resource — and the right systems and strategic partner can deliver a full team's capabilities at a fraction of the cost.
-    </p>
-    <div class="pitch-grid">
-      <div style="grid-column: 1 / -1; margin-bottom: -0.5rem;"><span class="eyebrow" style="color: rgba(250,249,246,0.35); font-size: 0.68rem;">Sound familiar?</span></div>
-      <div class="pitch-card reveal">
-        <div class="pitch-card-icon">📣</div>
-        <h3>Campaigns That Stall</h3>
-        <p>You're running ads but leads aren't converting. The targeting is too broad, the messaging doesn't resonate, and budget is burning without a system to capture and follow up on interest.</p>
+    <div class="gap-grid">
+      <div>
+        <div class="eyebrow">Free tool · Start with where you are</div>
+        <h2 class="display-md">Does ChatGPT know you exist?</h2>
+        <p class="body-lg">
+          The free AI Visibility Gap Analysis runs dozens of real checks across seven areas of your online presence, from Google and Maps to what the AI assistants say about you, and shows you the numbers.
+        </p>
+        <a href="https://gap.tentmakerstrategies.com" class="btn btn-primary" data-gap="section">Run the free AI Visibility Gap Analysis →</a>
       </div>
-      <div class="pitch-card reveal reveal-delay-1">
-        <div class="pitch-card-icon">🔧</div>
-        <h3>Tools That Don't Talk</h3>
-        <p>Your forms go to one place, your emails to another, your data sits in spreadsheets nobody checks. You need a system — but building one feels overwhelming and expensive.</p>
-      </div>
-      <div class="pitch-card reveal reveal-delay-2">
-        <div class="pitch-card-icon">⏳</div>
-        <h3>Time You Don't Have</h3>
-        <p>Every hour spent wrestling with technology is an hour away from your actual mission. You need someone who can build the machine so you can focus on the people.</p>
+      <div class="gap-card" aria-label="Sample Gap Analysis result with invented numbers">
+        <div class="instrument-title">Sample result</div>
+        <div class="gap-score"><span class="gap-score-num">62</span><span class="gap-score-of">of 100 overall</span></div>
+        <div class="gap-row"><span>Lead capture</span><div class="gap-bar"><i style="width:45%"></i></div><span>45%</span></div>
+        <div class="gap-row"><span>Website build</span><div class="gap-bar"><i style="width:84%"></i></div><span>84%</span></div>
+        <div class="gap-row"><span>Search visibility</span><div class="gap-bar"><i style="width:52%"></i></div><span>52%</span></div>
+        <div class="gap-row"><span>AI optimization</span><div class="gap-bar"><i style="width:78%"></i></div><span>78%</span></div>
+        <div class="gap-row"><span>AI visibility</span><div class="gap-bar"><i style="width:38%"></i></div><span>38%</span></div>
+        <div class="gap-row"><span>Paid ads</span><div class="gap-bar"><i style="width:60%"></i></div><span>60%</span></div>
+        <div class="gap-row"><span>Reputation and trust</span><div class="gap-bar"><i style="width:71%"></i></div><span>71%</span></div>
+        <span class="sample-tag">Sample · invented numbers</span>
       </div>
     </div>
   </div>
@@ -480,17 +566,16 @@ footer { background: var(--deep); color: rgba(250, 249, 246, 0.4); padding: 3rem
 <section class="services" id="services">
   <div class="container">
     <div class="services-header">
-      <div class="eyebrow reveal">What I Build</div>
-      <h2 class="display-lg reveal reveal-delay-1">Five disciplines.<br>One compounding system.</h2>
-      <p class="body-lg reveal reveal-delay-2">Each stands on its own. Together they multiply: the campaigns feed the systems, the systems sharpen the strategy, and the measurement tells you exactly what your money did.</p>
+      <div class="eyebrow">What I Build</div>
+      <h2 class="display-lg">Five disciplines.<br>One compounding system.</h2>
+      <p class="body-lg">You've got the vision. What's often missing is the machine: a strategy and a system working together to grow what you've built. Each discipline stands on its own. Together they compound.</p>
     </div>
 
-    <!-- Service 1 -->
-    <div class="service-block reveal">
+    <div class="service-block">
       <div>
         <div class="service-num">01</div>
-        <div class="service-name">Lead Generation &amp;<br>Campaign Strategy</div>
-        <p class="service-desc">End-to-end campaign systems built for your market, geography, and goals. The same engine that keeps a local contractor's job pipeline full reaches spiritual seekers across the 10/40 Window: precision targeting, automated capture, and follow-up that turns clicks into real conversations, not just clicks.</p>
+        <div class="service-name">Lead Generation &amp;<br>Targeting</div>
+        <p class="service-desc">Targeted lead generation is the piece most often missing online. I build campaign systems that find the individuals most likely to become your most loyal customers or most trusted partners, capture every one, and follow up until clicks become real conversations.</p>
         <div class="service-details">
           <span class="service-tag">Meta &amp; Google Ads</span>
           <span class="service-tag">Audience Strategy</span>
@@ -502,174 +587,152 @@ footer { background: var(--deep); color: rgba(250, 249, 246, 0.4); padding: 3rem
       </div>
       <div class="service-right">
         <h4>What This Looks Like</h4>
-        <div class="service-result"><div class="service-result-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12l5 5L20 7"/></svg></div><div class="service-result-text"><strong>Custom campaigns</strong> targeting your exact audience by location, language, interest, and behavior</div></div>
-        <div class="service-result"><div class="service-result-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12l5 5L20 7"/></svg></div><div class="service-result-text"><strong>Automated lead capture</strong> with intelligent routing, so no inquiry slips through the cracks</div></div>
-        <div class="service-result"><div class="service-result-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12l5 5L20 7"/></svg></div><div class="service-result-text"><strong>Live dashboards and a monthly report</strong> on cost per lead and exactly what to do next</div></div>
+        <div class="service-result"><div class="service-result-icon"></div><div class="service-result-text"><strong>Custom campaigns</strong> targeting your exact audience by location, language, interest, and behavior</div></div>
+        <div class="service-result"><div class="service-result-icon"></div><div class="service-result-text"><strong>Automated lead capture</strong> with intelligent routing, so no inquiry slips through the cracks</div></div>
+        <div class="service-result"><div class="service-result-icon"></div><div class="service-result-text"><strong>Clear tracking and a monthly report and analysis</strong> of cost per lead and what to do next</div></div>
       </div>
     </div>
 
-    <!-- Service 2 -->
-    <div class="service-block reveal">
+    <div class="service-block">
       <div>
         <div class="service-num">02</div>
-        <div class="service-name">AI Search<br>Optimization</div>
-        <p class="service-desc">When someone asks ChatGPT, Google's AI, or Perplexity about your field, you are either in the answer or you are invisible. I make your organization the one AI cites and trusts: the structured data, entity clarity, and technical layer that machines actually read, backed by presence on the surfaces where answers now happen. A home-services client I manage now surfaces at the top of AI results in their market, the direct fruit of this work.</p>
+        <div class="service-name">AI Visibility &amp;<br>Search Optimization</div>
+        <p class="service-desc">When someone asks ChatGPT, Google's AI, or Perplexity about your field, you are either in the answer or you are invisible. I build the structured data, clear identity, and technical layer that machines read, then measure whether AI names you.</p>
         <div class="service-details">
           <span class="service-tag">Answer Engine Optimization</span>
           <span class="service-tag">Schema &amp; Structured Data</span>
-          <span class="service-tag">Entity Clarity</span>
           <span class="service-tag">AI Crawler Access</span>
-          <span class="service-tag">Visibility Audit</span>
+          <span class="service-tag">Search Visibility</span>
+          <span class="service-tag">Gap Analysis</span>
         </div>
       </div>
       <div class="service-right">
         <h4>What This Looks Like</h4>
-        <div class="service-result"><div class="service-result-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12l5 5L20 7"/></svg></div><div class="service-result-text"><strong>A visibility audit and gap analysis</strong> showing exactly where AI can and cannot see you today</div></div>
-        <div class="service-result"><div class="service-result-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12l5 5L20 7"/></svg></div><div class="service-result-text"><strong>A machine-readable code layer</strong> so AI assistants quote you accurately instead of a competitor</div></div>
-        <div class="service-result"><div class="service-result-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12l5 5L20 7"/></svg></div><div class="service-result-text"><strong>Ongoing monitoring</strong> as AI answers shift, keeping you in the response</div></div>
+        <div class="service-result"><div class="service-result-icon"></div><div class="service-result-text"><strong>A visibility audit and gap analysis</strong> showing where AI and search can and cannot see you today</div></div>
+        <div class="service-result"><div class="service-result-icon"></div><div class="service-result-text"><strong>A machine-readable layer</strong> so AI assistants describe you accurately</div></div>
+        <div class="service-result"><div class="service-result-icon"></div><div class="service-result-text"><strong>Ongoing monitoring</strong> as AI answers shift, keeping you in the response</div></div>
       </div>
     </div>
 
-    <!-- Service 3 -->
-    <div class="service-block reveal">
+    <div class="service-block">
       <div>
         <div class="service-num">03</div>
-        <div class="service-name">AI Systems &amp;<br>Automation</div>
-        <p class="service-desc">Custom AI tools that beat enterprise software on both capability and cost while compounding your advantage. I have replaced subscriptions costing tens of thousands of dollars a year with tools a client owns outright, tuned to exactly how their team works, from data analysis to decision-ranking systems. If you can describe the bottleneck, I can build the system that removes it.</p>
-        <div class="service-details">
-          <span class="service-tag">Custom AI Tools</span>
-          <span class="service-tag">Workflow Automation</span>
-          <span class="service-tag">Data Pipelines</span>
-          <span class="service-tag">Decision Systems</span>
-          <span class="service-tag">Agentic Workflows</span>
-        </div>
-      </div>
-      <div class="service-right">
-        <h4>What This Looks Like</h4>
-        <div class="service-result"><div class="service-result-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12l5 5L20 7"/></svg></div><div class="service-result-text"><strong>A systems audit and gap analysis</strong> of which manual, slow, or expensive processes AI can take over</div></div>
-        <div class="service-result"><div class="service-result-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12l5 5L20 7"/></svg></div><div class="service-result-text"><strong>Purpose-built tools you own</strong>, replacing enterprise software you would otherwise rent forever</div></div>
-        <div class="service-result"><div class="service-result-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12l5 5L20 7"/></svg></div><div class="service-result-text"><strong>AI that carries the operational load</strong> so your team spends its hours on what only people can do</div></div>
-      </div>
-    </div>
-
-    <!-- Service 4 -->
-    <div class="service-block reveal">
-      <div>
-        <div class="service-num">04</div>
-        <div class="service-name">Web &amp; Digital<br>Rebuilds</div>
-        <p class="service-desc">Your website should be a lead machine, not a brochure. I rebuild sites from the ground up, engineered for AI visibility and lead capture from the first line of code. A recent complete rebuild for a high-end real estate firm replaced a static site with a system designed to be found, cited by AI, and to turn visitors into serious inquiries.</p>
+        <div class="service-name">Websites Designed<br>to Capture Leads</div>
+        <p class="service-desc">Your website should bring you leads. I rebuild sites from the ground up with lead strategy in the design: built to be found, to be cited by AI, and to turn visitors into serious inquiries.</p>
         <div class="service-details">
           <span class="service-tag">Complete Rebuilds</span>
-          <span class="service-tag">Custom HTML/CSS</span>
+          <span class="service-tag">Lead Strategy in Design</span>
           <span class="service-tag">AI Visibility Built In</span>
-          <span class="service-tag">Lead Capture</span>
           <span class="service-tag">Conversion</span>
           <span class="service-tag">Mobile-First</span>
         </div>
       </div>
       <div class="service-right">
         <h4>What This Looks Like</h4>
-        <div class="service-result"><div class="service-result-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12l5 5L20 7"/></svg></div><div class="service-result-text"><strong>An audit and gap analysis</strong> of your current site: where it leaks traffic, trust, and leads</div></div>
-        <div class="service-result"><div class="service-result-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12l5 5L20 7"/></svg></div><div class="service-result-text"><strong>A rebuild engineered for search, AI answers, and conversion</strong>, not just for looks</div></div>
-        <div class="service-result"><div class="service-result-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12l5 5L20 7"/></svg></div><div class="service-result-text"><strong>Lead capture and measurement wired in</strong> from day one, so the site works the moment it ships</div></div>
+        <div class="service-result"><div class="service-result-icon"></div><div class="service-result-text"><strong>An audit of your current site</strong>: where it leaks traffic, trust, and leads</div></div>
+        <div class="service-result"><div class="service-result-icon"></div><div class="service-result-text"><strong>A rebuild engineered for search, AI answers, and conversion</strong></div></div>
+        <div class="service-result"><div class="service-result-icon"></div><div class="service-result-text"><strong>Lead capture and measurement wired in</strong> from day one, so the site works the moment it ships</div></div>
       </div>
     </div>
 
-    <!-- Service 5 -->
-    <div class="service-block reveal">
+    <div class="service-block">
       <div>
-        <div class="service-num">05</div>
-        <div class="service-name">Organizational &amp;<br>Business Strategy</div>
-        <p class="service-desc">Sometimes the bottleneck is not a tool, it is the system around it. I help leaders simplify: audit what exists, find the gaps, design cleaner operational flows, set the KPIs that actually matter, and decide where an AI layer earns its place. I have taken a founder with resources and a vision from an idea to real multi-country impact with almost no organizational overhead.</p>
+        <div class="service-num">04</div>
+        <div class="service-name">Custom AI<br>Solutions</div>
+        <p class="service-desc">Systems, processes, and dashboards built around how your team works. If you can describe the bottleneck, I can build what removes it: reporting that writes itself, numbers interpreted in plain words, and workflows that give your team its hours back.</p>
         <div class="service-details">
-          <span class="service-tag">Audit &amp; Gap Analysis</span>
-          <span class="service-tag">Systems Design</span>
-          <span class="service-tag">KPI Frameworks</span>
-          <span class="service-tag">Process Simplification</span>
-          <span class="service-tag">AI Strategy</span>
-          <span class="service-tag">Growth Roadmaps</span>
+          <span class="service-tag">Dashboards</span>
+          <span class="service-tag">Automated Reporting</span>
+          <span class="service-tag">Workflow Systems</span>
+          <span class="service-tag">Decision Tools</span>
         </div>
       </div>
       <div class="service-right">
         <h4>What This Looks Like</h4>
-        <div class="service-result"><div class="service-result-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12l5 5L20 7"/></svg></div><div class="service-result-text"><strong>A stakeholder audit and gap analysis</strong> surfacing where friction, duplication, and blind spots live</div></div>
-        <div class="service-result"><div class="service-result-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12l5 5L20 7"/></svg></div><div class="service-result-text"><strong>A phased roadmap</strong> with clear owners, real KPIs, and measurable milestones</div></div>
-        <div class="service-result"><div class="service-result-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12l5 5L20 7"/></svg></div><div class="service-result-text"><strong>Straight answers on where AI and automation belong</strong>, and where they do not</div></div>
+        <div class="service-result"><div class="service-result-icon"></div><div class="service-result-text"><strong>A systems audit</strong> of which manual, slow, or expensive processes AI can take over</div></div>
+        <div class="service-result"><div class="service-result-icon"></div><div class="service-result-text"><strong>Solutions built for you</strong> and owned by you</div></div>
+        <div class="service-result"><div class="service-result-icon"></div><div class="service-result-text"><strong>AI that carries the operational load</strong> so your team spends its hours on what only people can do</div></div>
       </div>
     </div>
 
-    <!-- STRATEGY LAYER BAND -->
-    <div class="strategy-band reveal">
-      <div class="sb-label">The strategy layer<br>runs through<br>everything.</div>
+    <div class="service-block">
       <div>
-        <p>Every engagement, even a single campaign, begins with an audit and gap analysis and ends in objective measurement: live dashboards, a monthly written report, and a clear point of view on what to do next. You do not get a pile of deliverables. You get direction. Or bring me in as one partner for all of it, so you are not managing five vendors to build one system.</p>
+        <div class="service-num">05</div>
+        <div class="service-name">Digital Strategy &amp;<br>Active Management</div>
+        <p class="service-desc">A thoughtful, focused digital strategy is the difference-maker most organizations are sleeping on. I set the KPIs that matter, read the numbers every month, and keep adjusting the system as markets, platforms, and AI change.</p>
+        <div class="service-details">
+          <span class="service-tag">KPI Frameworks</span>
+          <span class="service-tag">Dashboards</span>
+          <span class="service-tag">Monthly Reporting</span>
+          <span class="service-tag">Growth Roadmaps</span>
+          <span class="service-tag">AI Strategy</span>
+        </div>
+      </div>
+      <div class="service-right">
+        <h4>What This Looks Like</h4>
+        <div class="service-result"><div class="service-result-icon"></div><div class="service-result-text"><strong>A phased roadmap</strong> with real KPIs and measurable milestones</div></div>
+        <div class="service-result"><div class="service-result-icon"></div><div class="service-result-text"><strong>A monthly written report and analysis</strong>: what happened, what it means, what to do next</div></div>
+        <div class="service-result"><div class="service-result-icon"></div><div class="service-result-text"><strong>Straight answers on where AI and automation belong</strong>, and where they do not</div></div>
       </div>
     </div>
 
+    <div class="strategy-band">
+      <div class="sb-label">One integrated,<br>actively managed<br>strategy.</div>
+      <div>
+        <p>Every engagement, even a single campaign, begins with an audit and gap analysis and ends in objective measurement: results tracking, a monthly written report with analysis, and clear insights on what to do next. You get direction, and a system that is actively managed. Bring me in for one discipline or for all five, working together as one system.</p>
+      </div>
+    </div>
   </div>
 </section>
+
 <!-- ══════ LEAD GEN FEATURE ══════ -->
 <section class="leadgen-feature" id="leadgen">
   <div class="container">
     <div class="leadgen-grid">
-      <div class="leadgen-left reveal">
+      <div class="leadgen-left">
         <div class="eyebrow">Lead Generation &amp; Targeting</div>
         <h2 class="display-md">Targeted lead generation<br>that reaches the right people</h2>
         <p class="body-lg">
-          This lead generation system doesn't just drive volume, it finds the exact people you're looking for in the exact places you need them. That same precision reaches homeowners inside a single service area, buyers in a specific market, or spiritual seekers in a closed-access city overseas. The targeting discipline is the same; only the audience changes.
+          The people most likely to become your customers and champions are out there now. Targeted lead generation finds them: the needle in the haystack. It is one of the most valuable pieces of an online strategy, and the one most often missing. The same precision works for a single service area, a specific market, or a defined audience anywhere in the world.
         </p>
         <p class="body-lg">
-          Every campaign is purpose-built: custom audience research, culturally-informed ad creative, automated lead capture through Messenger and WhatsApp, e-course delivery systems that nurture engagement, and real-time dashboards that put every lead in your team's hands the moment they respond.
+          Every campaign is purpose-built: custom audience research, ad creative that earns attention, systematic lead capture, and timely follow-up. Results start with sound strategy and grow with active management: measure, adapt, redeploy. You have clear visibility into every lead from the moment they respond.
         </p>
-        <div class="leadgen-stats">
-          <div class="leadgen-stat">
-            <div class="leadgen-stat-num" id="leadgenCounter">4,148+</div>
-            <div class="leadgen-stat-label">Measured Leads, 2026</div>
-          </div>
-          <div class="leadgen-stat">
-            <div class="leadgen-stat-num">56</div>
-            <div class="leadgen-stat-label">Booked Jobs, One Home Services Client, 2026</div>
-          </div>
-          <div class="leadgen-stat">
-            <div class="leadgen-stat-num">8</div>
-            <div class="leadgen-stat-label">Countries Reached</div>
-          </div>
+        <div class="service-details platform-tags">
+          <span class="service-tag">Facebook</span>
+          <span class="service-tag">Instagram</span>
+          <span class="service-tag">Google Search</span>
+          <span class="service-tag">Bing</span>
+          <span class="service-tag">ChatGPT ads</span>
         </div>
       </div>
-      <div class="leadgen-flow reveal reveal-delay-1">
+      <div class="leadgen-flow">
         <div class="flow-step">
           <div class="flow-num">1</div>
           <div class="flow-content">
-            <h4>Audience Research & Strategy</h4>
-            <p>Your ideal audience, mapped by location, language, behavior, and interest — then a multi-angle campaign designed to meet them where they are.</p>
+            <h4>Audience Research &amp; Strategy</h4>
+            <p>Your ideal audience, mapped by location, language, behavior, and interest, then a multi-angle campaign designed to meet them where they are.</p>
           </div>
         </div>
         <div class="flow-step">
           <div class="flow-num">2</div>
           <div class="flow-content">
             <h4>Campaign Deployment</h4>
-            <p>Precision-targeted ads across Meta platforms with multiple creative angles — felt-need, community, identity, and direct invitation — running simultaneously to learn what resonates.</p>
+            <p>Precision-targeted ads with several creative angles running at once, to learn what resonates.</p>
           </div>
         </div>
         <div class="flow-step">
           <div class="flow-num">3</div>
           <div class="flow-content">
-            <h4>Automated Lead Capture</h4>
-            <p>Messenger chatbots, WhatsApp flows, and instant forms capture lead data the moment someone responds — with intelligent routing based on ad source, language, and location.</p>
+            <h4>Systematic Lead Capture</h4>
+            <p>Every form, call, and message lands in one place the moment someone responds, tagged with where it came from, with an alert so your team can reply while interest is fresh.</p>
           </div>
         </div>
         <div class="flow-step">
           <div class="flow-num">4</div>
           <div class="flow-content">
-            <h4>Nurture & Engagement Systems</h4>
-            <p>Email-driven e-course sequences, discovery content, and targeted follow-up — automated to deepen engagement while your team focuses on personal connection.</p>
-          </div>
-        </div>
-        <div class="flow-step">
-          <div class="flow-num">5</div>
-          <div class="flow-content">
-            <h4>Real-Time Dashboards & Handoff</h4>
-            <p>Your follow-up team sees every new lead instantly in a custom dashboard — organized, tagged, and ready for personal outreach.</p>
+            <h4>Active Management &amp; Analysis</h4>
+            <p>I manage the campaign week to week and move budget toward what the numbers favor. Each month you get a written report and analysis: what happened, what it means, and what to do next.</p>
           </div>
         </div>
       </div>
@@ -677,121 +740,106 @@ footer { background: var(--deep); color: rgba(250, 249, 246, 0.4); padding: 3rem
   </div>
 </section>
 
-<!-- ══════ COST COMPARISON ══════ -->
-<section class="the-case" id="case">
-  <div class="container">
-    <div class="case-grid">
-      <div class="case-left reveal">
-        <div class="eyebrow">The Stewardship Case</div>
-        <h2 class="display-md">Maximum impact.<br>Faithful stewardship.</h2>
-        <p class="body-lg">
-          Every dollar entrusted to your organization carries weight. Faithful stewardship means getting the greatest possible impact from every resource — not overspending on overhead when a smarter system could do more with less.
-        </p>
-        <p class="body-lg">
-          Most organizations think they need a marketing manager, a web developer, a data analyst, an ad specialist, and a technology consultant. That's $300K+ in salaries before benefits, management, and turnover. With the right systems and a strategic partner, you get the same capabilities — often with better execution — at a fraction of the cost.
-        </p>
-      </div>
-      <div class="reveal reveal-delay-2">
-        <table class="compare-table">
-          <thead><tr><th>Capability</th><th>Hire Staff</th><th>Tentmaker</th></tr></thead>
-          <tbody>
-            <tr><td>Marketing / Ads</td><td>$66K/yr</td><td>Available</td></tr>
-            <tr><td>Web Development</td><td>$78K/yr</td><td>Available</td></tr>
-            <tr><td>Data / Analytics</td><td>$60K/yr</td><td>Available</td></tr>
-            <tr><td>IT / Systems</td><td>$54K/yr</td><td>Available</td></tr>
-            <tr><td>AI / Automation</td><td>$84K/yr</td><td>Available</td></tr>
-            <tr><td>Enterprise Software</td><td>$10K–$60K/yr</td><td>Replaced with tools you own</td></tr>
-            <tr class="total-row"><td>Annual Cost</td><td>$350K+ fixed</td><td>Engagements from $1,500/mo</td></tr>
-          </tbody>
-        </table>
-        <p class="body-sm" style="margin-top: 1rem;">Salary figures reflect average US compensation for these roles, before benefits, management, and turnover. Every engagement is scoped individually: you engage the capabilities you need, when you need them.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ══════ APPROACH ══════ -->
-<section id="approach">
-  <div class="container">
-    <div class="approach-header">
-      <div class="eyebrow reveal">The Process</div>
-      <h2 class="display-lg reveal reveal-delay-1">How an engagement works</h2>
-      <p class="body-lg reveal reveal-delay-2">A clear path from where you are to where you need to be.</p>
-    </div>
-    <div class="approach-timeline">
-      <div class="approach-step reveal">
-        <div class="approach-dot">1</div>
-        <div class="approach-step-content">
-          <h3>Discovery Call + Free Gap Analysis</h3>
-          <p>A 30-minute conversation to map your goals, constraints, and biggest bottlenecks. If your business runs on a digital engine, I review your website, lead flow, and visibility before we talk and walk you through where the system is leaking. You leave with a written gap list worth acting on, whether or not we ever work together.</p>
-        </div>
-      </div>
-      <div class="approach-step reveal">
-        <div class="approach-dot">2</div>
-        <div class="approach-step-content">
-          <h3>Strategic Proposal</h3>
-          <p>Within days, you receive a custom proposal outlining exactly what I'll build, why, and what results to expect. Clear pricing. Clear timeline. No surprises.</p>
-        </div>
-      </div>
-      <div class="approach-step reveal">
-        <div class="approach-dot">3</div>
-        <div class="approach-step-content">
-          <h3>Build & Deploy</h3>
-          <p>The build moves fast: most campaign systems are live within 1–2 weeks. You're involved at every decision point but never responsible for the technical execution. I handle the tooling — you handle the mission.</p>
-        </div>
-      </div>
-      <div class="approach-step reveal">
-        <div class="approach-dot">4</div>
-        <div class="approach-step-content">
-          <h3>Optimize & Scale</h3>
-          <p>Once the system is live, the work shifts to monitoring, optimizing, and expanding. Campaign performance reviews. New audience tests. System improvements. The relationship grows as your impact grows.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ══════ AI SECTION ══════ -->
+<!-- ══════ APPLIED AI ══════ -->
 <section class="ai-section" id="ai">
   <div class="container">
-    <div class="ai-header reveal">
+    <div class="ai-header">
       <div class="eyebrow">Applied AI</div>
       <h2 class="display-lg">Intelligent systems,<br>already running</h2>
-      <p class="body-lg">The organizations pulling ahead are not just using better tools. They are running intelligent systems that work around the clock. I build and deploy these now, for clients and inside my own operation, so the leverage is real, not a roadmap promise.</p>
+      <p class="body-lg">The entities pulling ahead use AI to remove friction from their processes and increase productivity. AI can supercharge finding, filtering, and analysis, and carry the right automation and reporting. Every solution I build keeps a human at the center. I run my own practice on these systems every day.</p>
     </div>
-    <div class="ai-grid">
-      <div class="ai-card reveal">
-        <div class="eyebrow">Custom Tools</div>
-        <h3>Software Built For You</h3>
-        <p>Decision tools, dashboards, and analysis systems built to your exact workflow, replacing enterprise software you would otherwise rent forever.</p>
+    <div class="ai-grid-3">
+      <div class="ai-card">
+        <div class="eyebrow">Custom Solutions</div>
+        <h3>Solutions built for you</h3>
+        <p>Systems, processes, and dashboards shaped to your exact workflow, and yours to keep.</p>
       </div>
-      <div class="ai-card reveal reveal-delay-1">
-        <div class="eyebrow">Automated Reporting</div>
-        <h3>Briefs, Not Spreadsheets</h3>
-        <p>Wake up to a summary: new leads, campaign performance, and follow-up priorities, assembled automatically and waiting in your inbox before your first coffee.</p>
+      <div class="ai-card">
+        <div class="eyebrow">Insight</div>
+        <h3>Trends you would have missed</h3>
+        <p>AI reviews your analytics and reports to surface trends and opportunities that are not immediately visible. I go through the findings with you, and the decisions stay yours.</p>
       </div>
-      <div class="ai-card reveal reveal-delay-2">
-        <div class="eyebrow">Workflow Agents</div>
-        <h3>Digital Staff That Don't Clock Out</h3>
-        <p>AI agents that monitor campaigns, flag issues, update dashboards, and trigger follow-up, running whether or not anyone is watching.</p>
+      <div class="ai-card">
+        <div class="eyebrow">Operations</div>
+        <h3>Routine work, handled on schedule</h3>
+        <p>Reports assembled, records updated, follow-ups flagged. The recurring work runs in the background, and a person reviews what matters.</p>
       </div>
-      <div class="ai-card reveal reveal-delay-3">
-        <div class="eyebrow">Decision Support</div>
-        <h3>Your Numbers, Interpreted</h3>
-        <p>Hand over your weekly sales or operations data and get back what it means: trends, warning flags, and a short focus list. Leaders read one page, not a spreadsheet.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ══════ WHO IT'S FOR ══════ -->
+<section id="audiences">
+  <div class="container">
+    <div class="audience-header">
+      <div class="eyebrow">Who it's for</div>
+      <h2 class="display-lg">The same disciplines,<br>applied to your world.</h2>
+    </div>
+    <div class="aud-grid">
+      <div class="aud-card" id="businesses">
+        <div class="service-label">Businesses</div>
+        <h3>Missing valuable leads?</h3>
+        <p>If your website and online strategy are not delivering leads, something specific is in the way. I find it, build the system that captures them, and show you the return.</p>
+        <ul class="aud-list">
+          <li>Lead generation that finds your most likely, most loyal customers</li>
+          <li>A website and search presence built to capture them</li>
+          <li>Numbers you can check every month</li>
+        </ul>
+        <div class="proof-line">A family-owned home services business took a hard hit when its market turned. It had no online lead generation and a fading online presence. After three months of working together it was back on track, and it is set to finish 2026 above $700,000 in revenue.</div>
       </div>
-      <div class="ai-card ai-card-featured reveal">
-        <div>
-          <div class="eyebrow">The Edge</div>
-          <h3>Custom tools that beat enterprise software on capability and cost, while compounding your advantage</h3>
-          <p>The next wave of high-impact organizations will not be built with big staffs. They will be built with sharp systems, a strategic partner, and AI that carries the operational load, so leaders spend their time on the mission and the people.</p>
+      <div class="aud-card" id="organizations">
+        <div class="service-label">Organizations</div>
+        <h3>Expand your reach.<br>Deepen your impact.</h3>
+        <p>You steward a mission and a budget others entrusted to you. I help you maximize your impact, and measure it.</p>
+        <ul class="aud-list">
+          <li>Clear measures of success for people reached and served, so the subjective becomes measurable</li>
+          <li>New participants and partners, found among the people most likely to join your mission</li>
+          <li>Follow-up systems, so everyone who raises a hand hears back</li>
+          <li>Ministry campaigns that find seekers and connect them with local partners on the ground</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════ WHAT YOU GET ══════ -->
+<section class="section-warm" id="approach">
+  <div class="container">
+    <div class="approach-header">
+      <div class="eyebrow">What every strategy needs</div>
+      <h2 class="display-lg">From where you are<br>to where you want to be</h2>
+    </div>
+    <div class="approach-timeline">
+      <div class="approach-step">
+        <div class="approach-dot">1</div>
+        <div class="approach-step-content">
+          <div class="step-verb">Understand</div>
+          <h3>Where you are</h3>
+          <p><strong>A clear picture of where you stand.</strong> It starts one to one: your goals, your numbers, what has been tried and what it cost. The free AI Visibility Gap Analysis adds a measured read of how people and AI assistants find you today.</p>
         </div>
-        <div class="ai-stats">
-          <div class="ai-stat"><div class="ai-stat-num">$60K/yr</div><div class="ai-stat-label">The software one client didn't have to buy</div></div>
-          <div class="ai-stat"><div class="ai-stat-num">24/7</div><div class="ai-stat-label">Operations that never clock out</div></div>
-          <div class="ai-stat"><div class="ai-stat-num">0</div><div class="ai-stat-label">Monthly licenses - the tools are yours</div></div>
-          <div class="ai-stat"><div class="ai-stat-num">1</div><div class="ai-stat-label">Partner. Full-team output.</div></div>
+      </div>
+      <div class="approach-step">
+        <div class="approach-dot">2</div>
+        <div class="approach-step-content">
+          <div class="step-verb">Chart</div>
+          <h3>Where you're going</h3>
+          <p><strong>A strategy with a target you can measure.</strong> You see where the present course leads, and a better one: a focused plan that begins with the smallest step able to prove itself.</p>
         </div>
+      </div>
+      <div class="approach-step">
+        <div class="approach-dot">3</div>
+        <div class="approach-step-content">
+          <div class="step-verb">Measure</div>
+          <h3>Whether it's working</h3>
+          <p><strong>Proof of what's working.</strong> The few numbers that matter, tracked and reported on a regular rhythm, with a read on what they mean and what to change. If something isn't delivering, you will know.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="strategy-band start-small">
+      <div class="sb-label">Clarity before you spend.<br>Proof before you scale.</div>
+      <div>
+        <p>It starts with two questions: where are you now, and where do you want to go? Then we take the easiest win first, at a fixed price. You see the numbers. We build from what works.</p>
       </div>
     </div>
   </div>
@@ -801,63 +849,60 @@ footer { background: var(--deep); color: rgba(250, 249, 246, 0.4); padding: 3rem
 <section class="about" id="about">
   <div class="container">
     <div class="about-grid">
-      <div class="about-photo reveal">
+      <div class="about-photo">
         <img src="adam-murphy.jpg" alt="Adam Murphy, founder of Tentmaker Strategies">
       </div>
-      <div class="about-right reveal reveal-delay-1">
+      <div class="about-right">
         <div class="eyebrow">Who You're Working With</div>
-        <h2 class="display-md" style="font-size: clamp(1.4rem, 2.5vw, 2.1rem);">Adam Murphy: Strategist and Systems Builder</h2>
+        <h2 class="display-md">Adam Murphy: Strategist and Systems Builder</h2>
         <p class="body-lg">
-          I founded Tentmaker Strategies on a simple observation: most organizations don't need a bigger team, they need the output a bigger team would produce. Founders and leaders come to me with real ambition and lean overhead, needing the capabilities of a marketing department, a data team, and a technology group without the payroll to match.
+          Most founders and business owners I work with are very good at what they do. Few have seen what a focused digital strategy can add to revenue and impact. It is the difference-maker most are sleeping on.
         </p>
         <p class="body-lg">
-          As your strategic partner, I design, build, and stand behind the systems that get you there: lead generation engines, measurement infrastructure, custom AI tools, and the strategy layer that ties them together. Everything I deploy gets pressure-tested in the field before a client ever touches it. I've built these systems for businesses climbing out of hard years and for mission-driven organizations reaching people across the world, the same disciplines and the same objective measurement, applied to whatever you are building.
+          I design, build, and stand behind the systems myself: lead generation campaigns, AI visibility, websites designed to maximize lead capture, and custom AI solutions. I have built them for businesses climbing out of hard years and for organizations growing their reach and impacting people across the world. The disciplines are the same, and so is the measurement.
+        </p>
+        <p class="body-lg">
+          Wherever you are starting from, I would be glad to help you find clarity, chart the course, and build what gets you there.
         </p>
         <div class="about-credentials">
           <span class="credential-tag">Strategic Consulting</span>
-          <span class="credential-tag">Lead Generation & Campaigns</span>
-          <span class="credential-tag">AI & Agentic Systems</span>
-          <span class="credential-tag">Data & Technology Solutions</span>
+          <span class="credential-tag">Lead Generation &amp; Campaigns</span>
+          <span class="credential-tag">AI Systems</span>
           <span class="credential-tag">Web Development</span>
-          <span class="credential-tag">Meta & Google Ads</span>
+          <span class="credential-tag">Google &amp; Meta Ads</span>
+          <span class="credential-tag">Dashboards &amp; Reporting</span>
           <span class="credential-tag">Organizational Strategy</span>
-          <span class="credential-tag">Global Missions</span>
-          <span class="credential-tag">Leadership Development</span>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ══════ CTA ══════ -->
-<section class="cta-section" id="contact">
+<!-- ══════ CONTACT ══════ -->
+<section class="cta-section section-warm" id="contact">
   <div class="container">
     <div class="cta-inner">
-      <div class="eyebrow reveal">Let's Talk</div>
-      <h2 class="display-lg reveal reveal-delay-1">Ready to build<br>something that lasts?</h2>
-      <p class="body-lg reveal reveal-delay-2">
-        Whether you're a ministry founder, nonprofit leader, or business owner building something that matters — tell me about your situation. I'll respond within 24 hours with a straight read on whether I can help and how.
+      <div class="eyebrow">Start a conversation</div>
+      <h2 class="display-lg">Expand your reach.<br>Know what's working.</h2>
+      <p class="body-lg">
+        Tell me where you are: what's working, what's not, and what you hope to accomplish. I read and respond to every message myself.
       </p>
-      <form class="cta-form reveal reveal-delay-3" id="contactForm" onsubmit="handleSubmit(event)">
-        <input type="text" name="name" placeholder="Your name" required>
-        <input type="email" name="email" placeholder="Email address" required>
-        <input type="tel" name="phone" placeholder="Phone number (optional)">
-        <input type="text" name="org" placeholder="Organization or business name">
-        <select name="interest" required>
-          <option value="" disabled selected>What are you looking for?</option>
-          <option value="lead-gen">Lead Generation & Campaign Strategy</option>
-          <option value="aio">AI Search Optimization</option>
-          <option value="ai-systems">AI Systems & Automation</option>
-          <option value="web">Web & Digital Rebuilds</option>
-          <option value="strategy">Organizational & Business Strategy</option>
-          <option value="partner">One partner for all of it</option>
-          <option value="all">Not sure, I need help figuring it out</option>
+      <form class="cta-form" id="contactForm" onsubmit="handleSubmit(event)">
+        <input type="text" id="f-name" name="name" placeholder="Your name" required>
+        <input type="email" id="f-email" name="email" placeholder="Email address" required>
+        <input type="tel" id="f-phone" name="phone" placeholder="Phone number (optional)">
+        <input type="text" id="f-org" name="org" placeholder="Organization or business name">
+        <select id="f-interest" name="interest" required>
+          <option value="" disabled selected>Which best describes you?</option>
+          <option value="business">I run a business</option>
+          <option value="mission">I lead a ministry, nonprofit or cause</option>
+          <option value="unsure">Not sure, I need help figuring it out</option>
         </select>
-        <textarea name="message" placeholder="Tell me about your situation — what's working, what's not, and what you're hoping to accomplish..."></textarea>
-        <button type="submit" class="btn btn-primary">Send Message →</button>
+        <textarea id="f-message" name="message" placeholder="Tell me about your situation..."></textarea>
+        <button type="submit" class="btn btn-primary">Start the conversation →</button>
       </form>
-      <div class="cta-or">or reach out directly</div>
-      <p class="cta-direct"><a href="mailto:adam@tentmakerstrategies.com">adam@tentmakerstrategies.com</a></p>
+      <div class="cta-or">or write to me directly</div>
+      <p class="cta-direct"><span class="email-text">adam@tentmakerstrategies.com</span></p>
     </div>
   </div>
 </section>
@@ -867,47 +912,40 @@ footer { background: var(--deep); color: rgba(250, 249, 246, 0.4); padding: 3rem
   <div class="container">
     <div class="footer-inner">
       <div class="footer-brand">Tentmaker Strategies</div>
+      <a class="footer-link gap-entry" href="https://gap.tentmakerstrategies.com" data-gap="footer">Free AI Visibility Gap Analysis</a>
       <div class="footer-right">© 2026 Tentmaker Strategies LLC · Texas</div>
     </div>
   </div>
 </footer>
 
 <script>
-// Nav scroll
 const nav = document.getElementById('nav');
 window.addEventListener('scroll', () => { nav.classList.toggle('scrolled', window.scrollY > 50); });
-
-// Mobile nav
 const navToggle = document.getElementById('navToggle');
 const navLinks = document.getElementById('navLinks');
 navToggle.addEventListener('click', () => { navLinks.classList.toggle('open'); });
 navLinks.querySelectorAll('a').forEach(a => { a.addEventListener('click', () => navLinks.classList.remove('open')); });
-
-// Scroll reveal
-const reveals = document.querySelectorAll('.reveal');
-const observer = new IntersectionObserver((entries) => {
-  entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('visible'); });
-}, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
-reveals.forEach(el => observer.observe(el));
-
-// Lead counter — static verified figure (refresh the number before publishing)
-(function() {
-  var hero = document.getElementById('leadCounter');
-  var feature = document.getElementById('leadgenCounter');
-  if (hero) hero.textContent = '4,148';
-  if (feature) feature.textContent = '4,148+';
-})();
-
-// Smooth scroll
 document.querySelectorAll('a[href^="#"]').forEach(anchor => {
   anchor.addEventListener('click', function(e) {
     e.preventDefault();
-    const target = document.querySelector(this.getAttribute('href'));
+    const id = this.getAttribute('href');
+    const target = id.length > 1 ? document.querySelector(id) : document.body;
     if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
   });
 });
 
-// Form handler - submits to Google Apps Script
+// Visitor tracking (Vercel Web Analytics): a click on any AI Visibility Gap Analysis link, and which one.
+// The short pause lets the event send before the tool opens in this tab.
+document.querySelectorAll('a[data-gap]').forEach(link => {
+  link.addEventListener('click', function(e) {
+    try { window.va('event', { name: 'Gap Analysis click', data: { location: this.dataset.gap } }); } catch (err) {}
+    if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+    e.preventDefault();
+    const href = this.href;
+    setTimeout(() => { window.location.href = href; }, 150);
+  });
+});
+
 function handleSubmit(e) {
   e.preventDefault();
   const form = e.target;
@@ -935,6 +973,7 @@ function handleSubmit(e) {
     body: JSON.stringify(payload)
   })
   .then(() => {
+    try { window.va('event', { name: 'Contact form sent', data: { type: payload.interest || 'none' } }); } catch (err) {}
     btn.textContent = 'Sent! I\'ll be in touch.';
     btn.style.background = '#2F5D8A';
     form.reset();

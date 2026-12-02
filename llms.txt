@@ -1,20 +1,38 @@
 # Tentmaker Strategies
 
-> Tentmaker Strategies LLC is the consultancy of Adam Murphy, a strategist and
-> systems builder based in Texas. The firm builds lead generation systems,
-> marketing measurement infrastructure, AI search optimization, and custom AI
-> implementations for ministries, nonprofits, and purpose-driven businesses.
+> Tentmaker Strategies LLC is the practice of Adam Murphy, a strategist and
+> systems builder based in Texas. He helps businesses, organizations, and
+> ministries reach new audiences and capture leads, conversations, and
+> partners, with a digital strategy that is measured and actively managed.
 
 ## Key facts
-- Founder: Adam Murphy (strategist and systems builder)
+- Founder: Adam Murphy (Strategist and Systems Builder)
 - Entity: Tentmaker Strategies LLC, Texas, founded February 2025
 - Contact: adam@tentmakerstrategies.com
-- Services: lead generation and campaign strategy, AI search optimization,
-  AI systems and automation, web and digital rebuilds, organizational and
-  business strategy
-- Proof: 4,148+ measured leads generated across client campaigns in 2026
-  across 8 countries; commercial clients in home services, real estate,
-  and energy
+- Serves: businesses (builders, home services, professional firms, small
+  businesses) and organizations (ministries, nonprofits, mission-driven teams)
+- Approach: understand where you are, chart where you're going, measure
+  whether it's working. Clear KPIs, results tracking, and a monthly written
+  report with analysis.
+
+## Five disciplines
+1. Lead Generation & Targeting: campaign systems on Facebook, Instagram,
+   Google Search, Bing, and ChatGPT ads that find, capture, and follow up
+   with the people most likely to become customers or partners.
+2. AI Visibility & Search Optimization: structured data, clear identity, and
+   the technical layer AI assistants and search engines read, then measuring
+   whether AI names you.
+3. Websites Designed to Capture Leads: rebuilds with lead strategy in the
+   design, built for search, AI answers, and conversion.
+4. Custom AI Solutions: systems, processes, and dashboards built around how a
+   team works.
+5. Digital Strategy & Active Management: KPIs, monthly reading of the
+   numbers, and ongoing adjustment.
+
+## Proof
+- A family-owned home services business with no online lead generation was
+  back on track after three months of working together and is set to finish
+  2026 above $700,000 in revenue.
 
 ## Pages
-- [Home](https://tentmakerstrategies.com/): services, results, and contact
+- [Home](https://tentmakerstrategies.com/): services, approach, and contact
