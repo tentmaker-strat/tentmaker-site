@@ -34,5 +34,10 @@
   back on track after three months of working together and is set to finish
   2026 above $700,000 in revenue.
 
+## Free tool
+- [AI Visibility Gap Analysis](https://gap.tentmakerstrategies.com): a free
+  check of how Google, Maps, and AI assistants such as ChatGPT see an
+  organization online, across seven areas. It takes a few minutes.
+
 ## Pages
 - [Home](https://tentmakerstrategies.com/): services, approach, and contact
