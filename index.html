@@ -109,10 +109,7 @@
       },
       "url": "https://tentmakerstrategies.com/",
       "email": "adam@tentmakerstrategies.com",
-      "description": "Adam Murphy is a strategist and systems builder and the founder of Tentmaker Strategies LLC. He designs, builds, and actively manages lead generation campaigns, AI visibility, websites designed to capture leads, and custom AI solutions for businesses and mission-driven organizations.",
-      "sameAs": [
-        "https://www.youtube.com/watch?v=fGHaj32533U"
-      ]
+      "description": "Adam Murphy is a strategist and systems builder and the founder of Tentmaker Strategies LLC. He designs, builds, and actively manages lead generation campaigns, AI visibility, websites designed to capture leads, and custom AI solutions for businesses and mission-driven organizations."
     },
     {
       "@type": "WebSite",
@@ -247,8 +244,11 @@ nav.scrolled { border-bottom-color: var(--border); padding: 0.8rem 2rem; }
 .nav-links { display: flex; gap: 1.9rem; align-items: center; list-style: none; }
 .nav-links a { font-size: 0.82rem; font-weight: 500; color: var(--muted); text-decoration: none; letter-spacing: 0.02em; transition: color 0.3s ease; white-space: nowrap; }
 .nav-links a:hover { color: var(--ink); }
-.nav-cta { font-size: 0.82rem !important; font-weight: 600 !important; color: var(--paper) !important; background: var(--ink); padding: 0.6rem 1.4rem; border-radius: 6px; transition: background 0.3s ease, transform 0.2s ease !important; }
+.nav-cta { font-size: 0.82rem !important; font-weight: 600 !important; color: var(--paper) !important; background: var(--ink); border: 1.5px solid transparent; padding: calc(0.6rem - 1.5px) calc(1.4rem - 1.5px); border-radius: 6px; transition: background 0.3s ease, transform 0.2s ease !important; }
 .nav-cta:hover { background: var(--accent) !important; color: var(--paper) !important; transform: translateY(-1px); }
+/* Hollow menu button: same look as the hero's hollow button, same size as the solid menu button (padding trimmed by the border width). */
+.nav-cta-outline { font-size: 0.82rem !important; font-weight: 600 !important; color: var(--ink) !important; background: transparent; border: 1.5px solid var(--border); padding: calc(0.6rem - 1.5px) calc(1.4rem - 1.5px); border-radius: 6px; transition: border-color 0.3s ease, transform 0.2s ease !important; }
+.nav-cta-outline:hover { border-color: var(--ink); transform: translateY(-1px); }
 .nav-toggle { display: none; background: none; border: none; cursor: pointer; padding: 0.5rem; z-index: 101; }
 .nav-toggle span { display: block; width: 22px; height: 2px; background: var(--ink); margin: 5px 0; transition: all 0.3s ease; }
 
@@ -333,6 +333,22 @@ nav.scrolled { border-bottom-color: var(--border); padding: 0.8rem 2rem; }
 .pitch-card-mark { font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-size: 1.05rem; color: var(--accent-light); margin-bottom: 0.9rem; }
 .pitch-card h3 { font-size: 1.2rem; margin-bottom: 0.6rem; color: var(--paper); }
 .pitch-card p { font-size: 0.88rem; line-height: 1.7; color: rgba(250, 249, 246, 0.55); }
+
+/* ══════ DARK SECTION DECORATIONS ══════
+   Decoration only (aria-hidden). They sit in the empty space to the right of the text and never behind it:
+   left edge = text column width + 56px gap; right edge = the screen edge. Hidden below 1180px wide so phones and tablets show clean text. No animation. */
+.deco-host { position: relative; }
+.deco { position: absolute; pointer-events: none; display: none; }
+@media (min-width: 1180px) {
+  .deco { display: block; }
+  .deco svg { display: block; width: 100%; height: 100%; }
+  .deco-signal { top: -1rem; bottom: 0; left: 836px; right: calc(-1 * max(2rem, 50vw - 568px)); max-width: 560px; }
+  .deco-grid { top: -7rem; bottom: 0; left: 756px; right: calc(-1 * max(2rem, 50vw - 568px));
+    background-image: linear-gradient(rgba(127, 180, 240, 0.10) 1px, transparent 1px), linear-gradient(90deg, rgba(127, 180, 240, 0.10) 1px, transparent 1px);
+    background-size: 44px 44px;
+    -webkit-mask-image: radial-gradient(ellipse 85% 90% at 70% 30%, #000 0%, transparent 78%); mask-image: radial-gradient(ellipse 85% 90% at 70% 30%, #000 0%, transparent 78%); }
+  .deco-course { top: -2rem; bottom: 0; left: 756px; right: calc(-1 * max(2rem, 50vw - 568px)); max-width: 520px; }
+}
 
 /* ══════ GAP ANALYSIS ══════ */
 .gap-band { background: var(--warm); }
@@ -499,13 +515,16 @@ footer { background: var(--deep); color: rgba(250, 249, 246, 0.62); padding: 3re
   .about-grid { grid-template-columns: 1fr; gap: 3rem; }
   .about-photo { aspect-ratio: 16/9; }
 }
-@media (max-width: 700px) {
-  section { padding: 5rem 0; }
-  .container { padding: 0 1.2rem; }
+/* The full menu bar needs about 1120px. Below that, the menu opens from the button (tablets and phones). */
+@media (max-width: 1120px) {
   .nav-links { display: none; position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: var(--paper); flex-direction: column; justify-content: center; align-items: center; gap: 2rem; z-index: 99; }
   .nav-links.open { display: flex; }
   .nav-links a { font-size: 1.2rem; }
   .nav-toggle { display: block; }
+}
+@media (max-width: 700px) {
+  section { padding: 5rem 0; }
+  .container { padding: 0 1.2rem; }
   .footer-inner { flex-direction: column; gap: 1rem; text-align: center; }
   .door { padding: 1.4rem 1.3rem; }
   .door-name { font-size: 1.5rem; }
@@ -528,7 +547,7 @@ footer { background: var(--deep); color: rgba(250, 249, 246, 0.62); padding: 3re
     <li><a href="#leadgen">Lead Generation</a></li>
     <li><a href="#ai">AI Solutions</a></li>
     <li><a href="#about">About</a></li>
-    <li><a href="#contact">Start a conversation</a></li>
+    <li><a href="#contact" class="nav-cta-outline">Start a conversation</a></li>
     <li class="gap-entry"><a href="https://gap.tentmakerstrategies.com" class="nav-cta" data-gap="menu">Free AI Visibility Gap Analysis</a></li>
   </ul>
   <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-controls="navLinks" aria-expanded="false"><span></span><span></span><span></span></button>
@@ -604,6 +623,9 @@ footer { background: var(--deep); color: rgba(250, 249, 246, 0.62); padding: 3re
 <!-- ══════ PROBLEM ══════ -->
 <section class="pitch" id="problem">
   <div class="container">
+    <div class="deco-host">
+    <!-- Decoration only: "scatter to signal" (approved by Adam Dec 2 2026). Shown on wide screens only, in the empty space right of the text. -->
+    <div class="deco deco-signal" aria-hidden="true"><svg focusable="false" viewBox="0 0 560 470" preserveAspectRatio="xMinYMid meet"><g fill="#FAF9F6"><circle cx="10" cy="415.9" r="2.1" fill-opacity="0.09"/><circle cx="403.9" cy="249.1" r="2.2" fill-opacity="0.15"/><circle cx="417.7" cy="253.4" r="2.8" fill-opacity="0.13"/><circle cx="451" cy="124.1" r="2.3" fill-opacity="0.14"/><circle cx="386.9" cy="43.2" r="2.8" fill-opacity="0.12"/><circle cx="508.1" cy="367.2" r="1.8" fill-opacity="0.12"/><circle cx="508.5" cy="316.1" r="2.8" fill-opacity="0.13"/><circle cx="502.5" cy="410.6" r="2.3" fill-opacity="0.10"/><circle cx="462.1" cy="162.9" r="1.9" fill-opacity="0.10"/><circle cx="241.4" cy="146.8" r="3.3" fill-opacity="0.13"/><circle cx="403.8" cy="397.5" r="1.7" fill-opacity="0.10"/><circle cx="312.7" cy="238.8" r="2.4" fill-opacity="0.09"/><circle cx="500.8" cy="43.6" r="2.3" fill-opacity="0.10"/><circle cx="368.8" cy="417.5" r="2.5" fill-opacity="0.09"/><circle cx="229" cy="141.9" r="2.3" fill-opacity="0.11"/><circle cx="189.6" cy="248.6" r="2.7" fill-opacity="0.09"/><circle cx="499.5" cy="216.9" r="3.2" fill-opacity="0.13"/><circle cx="352.5" cy="242" r="2.5" fill-opacity="0.14"/><circle cx="517.4" cy="190.6" r="2.9" fill-opacity="0.10"/><circle cx="326.9" cy="170.8" r="2.2" fill-opacity="0.11"/><circle cx="439.1" cy="397.3" r="1.8" fill-opacity="0.15"/><circle cx="52" cy="194.9" r="1.9" fill-opacity="0.08"/><circle cx="548" cy="114.6" r="2.7" fill-opacity="0.08"/><circle cx="256.8" cy="275" r="1.8" fill-opacity="0.16"/><circle cx="487.7" cy="402.9" r="3.2" fill-opacity="0.16"/><circle cx="421" cy="138.4" r="1.6" fill-opacity="0.09"/><circle cx="51.1" cy="20.7" r="2.7" fill-opacity="0.09"/><circle cx="410.2" cy="230.4" r="2.8" fill-opacity="0.09"/><circle cx="486.3" cy="121.1" r="2.3" fill-opacity="0.16"/><circle cx="73.9" cy="230.4" r="1.6" fill-opacity="0.16"/><circle cx="353.9" cy="416.5" r="1.6" fill-opacity="0.16"/><circle cx="111.6" cy="436.6" r="2.6" fill-opacity="0.14"/><circle cx="153.8" cy="115.8" r="2.0" fill-opacity="0.13"/><circle cx="38.3" cy="350.9" r="2.9" fill-opacity="0.14"/><circle cx="279" cy="34.1" r="1.8" fill-opacity="0.16"/><circle cx="80.6" cy="315.8" r="3.2" fill-opacity="0.07"/><circle cx="486.9" cy="390.4" r="3.4" fill-opacity="0.17"/><circle cx="423" cy="200.4" r="2.0" fill-opacity="0.14"/><circle cx="486.4" cy="191.3" r="2.0" fill-opacity="0.11"/><circle cx="489" cy="260.3" r="2.2" fill-opacity="0.13"/><circle cx="406.8" cy="164.1" r="2.9" fill-opacity="0.11"/><circle cx="117.3" cy="154" r="3.4" fill-opacity="0.17"/><circle cx="351.5" cy="395" r="3.3" fill-opacity="0.09"/><circle cx="358.4" cy="78.2" r="2.5" fill-opacity="0.13"/><circle cx="426.6" cy="426.7" r="2.5" fill-opacity="0.09"/><circle cx="251.2" cy="91.4" r="2.8" fill-opacity="0.12"/><circle cx="313.2" cy="237.9" r="3.0" fill-opacity="0.11"/><circle cx="415.5" cy="31.2" r="2.1" fill-opacity="0.12"/><circle cx="119.5" cy="330.9" r="2.1" fill-opacity="0.09"/><circle cx="366.2" cy="204.5" r="1.7" fill-opacity="0.15"/><circle cx="454.3" cy="413.6" r="3.2" fill-opacity="0.14"/><circle cx="527.8" cy="30.8" r="3.0" fill-opacity="0.13"/><circle cx="401" cy="406.2" r="1.7" fill-opacity="0.08"/><circle cx="53.3" cy="66.5" r="1.8" fill-opacity="0.07"/><circle cx="336.7" cy="426.7" r="1.9" fill-opacity="0.08"/><circle cx="119.2" cy="310.2" r="2.0" fill-opacity="0.12"/><circle cx="546.7" cy="201.7" r="2.8" fill-opacity="0.15"/><circle cx="224.3" cy="199.1" r="1.7" fill-opacity="0.09"/><circle cx="446.1" cy="439" r="1.9" fill-opacity="0.16"/><circle cx="284.7" cy="72.5" r="2.0" fill-opacity="0.13"/><circle cx="102.1" cy="53.6" r="2.1" fill-opacity="0.13"/><circle cx="310.3" cy="226.7" r="3.4" fill-opacity="0.08"/><circle cx="233.2" cy="155.2" r="1.6" fill-opacity="0.07"/><circle cx="233.3" cy="59.3" r="2.0" fill-opacity="0.16"/><circle cx="429.8" cy="348.5" r="2.4" fill-opacity="0.16"/><circle cx="529.7" cy="364.4" r="2.8" fill-opacity="0.13"/><circle cx="197.9" cy="195" r="2.5" fill-opacity="0.12"/><circle cx="316.4" cy="330.4" r="2.8" fill-opacity="0.13"/><circle cx="403.6" cy="400.3" r="3.1" fill-opacity="0.17"/><circle cx="246.6" cy="229.4" r="3.3" fill-opacity="0.17"/><circle cx="203.2" cy="54.1" r="2.2" fill-opacity="0.16"/><circle cx="392.5" cy="337.4" r="3.3" fill-opacity="0.15"/><circle cx="121.8" cy="122.4" r="3.0" fill-opacity="0.08"/><circle cx="504.4" cy="364.1" r="2.7" fill-opacity="0.14"/><circle cx="299.4" cy="210.5" r="3.2" fill-opacity="0.13"/><circle cx="481.8" cy="136.4" r="2.8" fill-opacity="0.11"/><circle cx="223.3" cy="100.6" r="2.7" fill-opacity="0.09"/><circle cx="495.4" cy="373.5" r="2.2" fill-opacity="0.14"/><circle cx="483.8" cy="69.8" r="2.2" fill-opacity="0.16"/><circle cx="10.7" cy="76.7" r="2.3" fill-opacity="0.07"/><circle cx="384.1" cy="406.1" r="1.9" fill-opacity="0.09"/><circle cx="521.6" cy="320.9" r="1.9" fill-opacity="0.08"/><circle cx="348.4" cy="26.9" r="3.1" fill-opacity="0.13"/><circle cx="415.6" cy="75.1" r="2.2" fill-opacity="0.14"/><circle cx="525.7" cy="255.6" r="2.7" fill-opacity="0.15"/><circle cx="389.3" cy="335.5" r="2.7" fill-opacity="0.08"/><circle cx="34.5" cy="283.7" r="2.0" fill-opacity="0.13"/><circle cx="145.5" cy="115.9" r="2.7" fill-opacity="0.13"/><circle cx="448.9" cy="123" r="3.2" fill-opacity="0.08"/><circle cx="383" cy="194.9" r="3.0" fill-opacity="0.14"/><circle cx="444.5" cy="65" r="3.3" fill-opacity="0.12"/><circle cx="454.4" cy="202.7" r="3.2" fill-opacity="0.15"/><circle cx="402.7" cy="410.4" r="3.1" fill-opacity="0.09"/><circle cx="398.6" cy="86.5" r="1.8" fill-opacity="0.16"/><circle cx="525.6" cy="44.3" r="1.7" fill-opacity="0.10"/><circle cx="518" cy="394" r="3.3" fill-opacity="0.10"/><circle cx="117.1" cy="32.8" r="2.4" fill-opacity="0.13"/><circle cx="86.4" cy="158.9" r="2.5" fill-opacity="0.09"/><circle cx="39.7" cy="39.1" r="1.8" fill-opacity="0.13"/><circle cx="262.7" cy="367.5" r="2.9" fill-opacity="0.12"/><circle cx="388.2" cy="186.9" r="2.7" fill-opacity="0.17"/><circle cx="426.1" cy="433.7" r="2.9" fill-opacity="0.13"/><circle cx="443.5" cy="93.6" r="1.7" fill-opacity="0.14"/><circle cx="359.2" cy="205.4" r="2.6" fill-opacity="0.11"/><circle cx="277" cy="72.4" r="1.7" fill-opacity="0.08"/><circle cx="201.3" cy="168.2" r="2.0" fill-opacity="0.13"/><circle cx="77.7" cy="42.4" r="1.6" fill-opacity="0.15"/><circle cx="479.5" cy="39.1" r="3.0" fill-opacity="0.10"/><circle cx="227.3" cy="410.5" r="3.0" fill-opacity="0.07"/><circle cx="546.4" cy="108.4" r="2.8" fill-opacity="0.11"/><circle cx="27.9" cy="94.3" r="3.0" fill-opacity="0.15"/><circle cx="144.5" cy="388.7" r="3.1" fill-opacity="0.10"/><circle cx="258" cy="148.5" r="2.1" fill-opacity="0.16"/><circle cx="479.8" cy="311.6" r="2.5" fill-opacity="0.16"/><circle cx="452.7" cy="369.6" r="3.0" fill-opacity="0.17"/><circle cx="383.3" cy="142.7" r="2.9" fill-opacity="0.10"/><circle cx="476.6" cy="90.1" r="3.1" fill-opacity="0.14"/><circle cx="450.6" cy="220.8" r="3.0" fill-opacity="0.15"/><circle cx="33" cy="119.7" r="2.0" fill-opacity="0.07"/><circle cx="321.9" cy="369.1" r="2.7" fill-opacity="0.16"/><circle cx="477.3" cy="369.8" r="2.0" fill-opacity="0.13"/><circle cx="258.2" cy="186" r="2.6" fill-opacity="0.15"/><circle cx="289.5" cy="185" r="2.5" fill-opacity="0.09"/><circle cx="389.8" cy="351.8" r="2.1" fill-opacity="0.10"/><circle cx="341.6" cy="257.2" r="3.3" fill-opacity="0.13"/><circle cx="180.8" cy="278.1" r="2.6" fill-opacity="0.13"/><circle cx="318.4" cy="89.4" r="2.0" fill-opacity="0.08"/><circle cx="190.1" cy="292.6" r="3.2" fill-opacity="0.13"/><circle cx="220.2" cy="169.3" r="2.3" fill-opacity="0.08"/><circle cx="93.6" cy="42.8" r="2.5" fill-opacity="0.11"/><circle cx="59.4" cy="292.7" r="2.3" fill-opacity="0.12"/><circle cx="63.7" cy="381.3" r="2.1" fill-opacity="0.10"/><circle cx="75.6" cy="107.3" r="2.4" fill-opacity="0.09"/><circle cx="338.1" cy="268.6" r="3.0" fill-opacity="0.15"/><circle cx="275.9" cy="392.8" r="2.8" fill-opacity="0.08"/><circle cx="346.9" cy="336.6" r="3.2" fill-opacity="0.13"/><circle cx="532.3" cy="145" r="3.4" fill-opacity="0.07"/><circle cx="65.7" cy="152.3" r="3.1" fill-opacity="0.16"/><circle cx="400.6" cy="255.1" r="2.0" fill-opacity="0.12"/><circle cx="429.3" cy="99.8" r="3.1" fill-opacity="0.14"/><circle cx="324.1" cy="429" r="2.2" fill-opacity="0.07"/><circle cx="406.8" cy="241.3" r="2.7" fill-opacity="0.14"/><circle cx="378.1" cy="39.6" r="2.9" fill-opacity="0.17"/><circle cx="466.6" cy="312.3" r="2.6" fill-opacity="0.09"/><circle cx="350.2" cy="264" r="2.4" fill-opacity="0.07"/><circle cx="475.9" cy="300.7" r="3.4" fill-opacity="0.10"/><circle cx="411.9" cy="423.5" r="2.6" fill-opacity="0.13"/><circle cx="117" cy="124.1" r="2.4" fill-opacity="0.11"/><circle cx="35.5" cy="264.1" r="3.0" fill-opacity="0.15"/><circle cx="56" cy="151.6" r="2.7" fill-opacity="0.11"/><circle cx="181.4" cy="144.7" r="1.7" fill-opacity="0.11"/><circle cx="243.3" cy="293.1" r="2.5" fill-opacity="0.12"/><circle cx="243.2" cy="287.9" r="3.2" fill-opacity="0.16"/><circle cx="259.7" cy="378" r="3.4" fill-opacity="0.13"/><circle cx="228.4" cy="290.1" r="1.7" fill-opacity="0.10"/><circle cx="25.3" cy="381.5" r="1.8" fill-opacity="0.09"/><circle cx="369.9" cy="115.2" r="2.1" fill-opacity="0.08"/><circle cx="420.5" cy="152" r="2.7" fill-opacity="0.15"/><circle cx="17.7" cy="374.8" r="3.2" fill-opacity="0.15"/><circle cx="525" cy="51.2" r="1.9" fill-opacity="0.07"/><circle cx="540.9" cy="225" r="2.1" fill-opacity="0.12"/><circle cx="461.1" cy="324.4" r="3.0" fill-opacity="0.07"/><circle cx="71.8" cy="285.2" r="2.9" fill-opacity="0.08"/><circle cx="165.3" cy="194.3" r="3.0" fill-opacity="0.14"/><circle cx="351" cy="87.4" r="3.3" fill-opacity="0.17"/><circle cx="343.9" cy="330.3" r="1.9" fill-opacity="0.16"/><circle cx="96.2" cy="167.9" r="2.9" fill-opacity="0.11"/><circle cx="260.6" cy="443.5" r="2.4" fill-opacity="0.13"/><circle cx="366.8" cy="63.9" r="1.9" fill-opacity="0.09"/><circle cx="462.5" cy="164.7" r="3.4" fill-opacity="0.12"/></g><line x1="40" y1="400" x2="500" y2="90" stroke="#7FB4F0" stroke-opacity=".28" stroke-width="1.2"/><g fill="#7FB4F0"><circle cx="40" cy="400" r="3.4" fill-opacity="0.45"/><circle cx="86" cy="369" r="3.4" fill-opacity="0.50"/><circle cx="132" cy="338" r="3.4" fill-opacity="0.55"/><circle cx="178" cy="307" r="3.4" fill-opacity="0.60"/><circle cx="224" cy="276" r="3.4" fill-opacity="0.65"/><circle cx="270" cy="245" r="3.4" fill-opacity="0.70"/><circle cx="316" cy="214" r="3.4" fill-opacity="0.75"/><circle cx="362" cy="183" r="3.4" fill-opacity="0.80"/><circle cx="408" cy="152" r="3.4" fill-opacity="0.85"/><circle cx="454" cy="121" r="3.4" fill-opacity="0.90"/><circle cx="500" cy="90" r="3.4" fill-opacity="0.95"/></g></svg></div>
     <div class="eyebrow">The Problem</div>
     <h2 class="display-lg">
       Most digital spending is a guess.<br>
@@ -618,6 +640,7 @@ footer { background: var(--deep); color: rgba(250, 249, 246, 0.62); padding: 3re
     <p class="lead-claim">
       Every tool is only as good as the strategy that directs it, the system around it, and the person actively managing it.
     </p>
+    </div>
     <div class="pitch-grid">
       <div class="pitch-grid-label"><span class="eyebrow">Sound familiar?</span></div>
       <div class="pitch-card">
@@ -784,7 +807,7 @@ footer { background: var(--deep); color: rgba(250, 249, 246, 0.62); padding: 3re
     <div class="strategy-band">
       <div class="sb-label">One integrated,<br>actively managed<br>strategy.</div>
       <div>
-        <p>Every engagement, even a single campaign, begins with an audit and gap analysis and ends in objective measurement: results tracking, a monthly written report with analysis, and clear insights on what to do next. You get direction, and a system that is actively managed. Bring me in for one discipline or for all five, working together as one system.</p>
+        <p>Every engagement, even a single campaign, begins with a clear look at where you are and ends in objective measurement: results tracking, a monthly written report with analysis, and clear insights on what to do next. You get direction, and a system that is actively managed. Bring me in for one discipline or for all five, working together as one system.</p>
       </div>
     </div>
   </div>
@@ -848,10 +871,14 @@ footer { background: var(--deep); color: rgba(250, 249, 246, 0.62); padding: 3re
 <!-- ══════ APPLIED AI ══════ -->
 <section class="ai-section" id="ai">
   <div class="container">
+    <div class="deco-host">
+    <!-- Decoration only: survey grid with the course line (approved by Adam Dec 2 2026). Open circle = where you are; filled circle = where you're going. Wide screens only. -->
+    <div class="deco deco-grid" aria-hidden="true"></div><div class="deco deco-course" aria-hidden="true"><svg focusable="false" viewBox="0 0 520 380" preserveAspectRatio="xMinYMid meet"><path d="M40 330 C 140 322, 200 280, 270 232 S 390 120, 470 70" fill="none" stroke="#7FB4F0" stroke-opacity=".55" stroke-width="2" stroke-linecap="round"/><circle cx="40" cy="330" r="5" fill="#1A1612" stroke="#7FB4F0" stroke-opacity=".7" stroke-width="2"/><circle cx="470" cy="70" r="5.5" fill="#7FB4F0" fill-opacity=".8"/></svg></div>
     <div class="ai-header">
       <div class="eyebrow">Applied AI</div>
       <h2 class="display-lg">Intelligent systems,<br>already running</h2>
       <p class="body-lg">The entities pulling ahead use AI to remove friction from their processes and increase productivity. AI can supercharge finding, filtering, and analysis, and carry the right automation and reporting. Every solution I build keeps a human at the center. I run my own practice on these systems every day.</p>
+    </div>
     </div>
     <div class="ai-grid-3">
       <div class="ai-card">
@@ -920,7 +947,7 @@ footer { background: var(--deep); color: rgba(250, 249, 246, 0.62); padding: 3re
         <div class="approach-step-content">
           <div class="step-verb">Understand</div>
           <h3>Where you are</h3>
-          <p><strong>A clear picture of where you stand.</strong> It starts one to one: your goals, your numbers, what has been tried and what it cost. The free AI Visibility Gap Analysis adds a measured read of how people and AI assistants find you today.</p>
+          <p><strong>A clear picture of where you stand.</strong> It starts one to one: your goals, your numbers, what has been tried and what it cost. Where it fits, the free AI Visibility Gap Analysis adds a measured read of how people and AI assistants find you today.</p>
         </div>
       </div>
       <div class="approach-step">
